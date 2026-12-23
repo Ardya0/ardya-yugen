@@ -1,0 +1,34 @@
+
+backend:
+  name: turbo-github
+  turbo_site_id: 83e5d21b-78e6-4aa3-8a66-5c3e8aaebcef
+  branch: main
+
+media_folder: "uploads"
+public_folder: "/ardya-yugen/uploads"
+
+collections:
+  - name: "articles"
+    label: "مقالات و نقدها"
+    folder: "content/articles"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "عنوان مقاله", name: "title", widget: "string" }
+      - { label: "توضیحات کوتاه", name: "description", widget: "text" }
+      - { label: "دسته‌بندی", name: "category", widget: "string" }
+      - { label: "تصویر", name: "image", widget: "image", required: false }
+      - { label: "متن مقاله", name: "body", widget: "markdown" }
+
+  - name: "anime"
+    label: "انیمه‌ها"
+    folder: "content/anime"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "نام انیمه", name: "title", widget: "string" }
+      - { label: "نام انگلیسی", name: "english", widget: "string" }
+      - { label: "ژانر", name: "genre", widget: "string" }
+      - { label: "خلاصه", name: "description", widget: "text" }
+      - { label: "پوستر", name: "image", widget: "image", required: false }
+      - { label: "معرفی کامل", name: "body", widget: "markdown" }
