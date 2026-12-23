@@ -108,7 +108,14 @@ function parseFrontMatter(raw,filename){
  const item={slug:filename.replace(/\.md$/i,""),body:raw};const m=raw.match(/^---\s*\r?\n([\s\S]*?)\r?\n---\s*\r?\n?([\s\S]*)$/);if(!m)return item;item.body=m[2];let key="",block=false;
  m[1].split(/\r?\n/).forEach(line=>{if(/^\s+/.test(line)&&key&&block){item[key]=(item[key]||"")+"\n"+line.trim();return;}const x=line.match(/^([A-Za-z0-9_-]+):\s*(.*)$/);if(!x)return;key=x[1];let v=x[2].trim();block=v==="|"||v===">";if(block){item[key]="";return;}if((v.startsWith('"')&&v.endsWith('"'))||(v.startsWith("'")&&v.endsWith("'")))v=v.slice(1,-1);item[key]=v;});return item;
 }
-function cmsImageUrl(value){if(!value)return"";if(/^https?:\/\//i.test(value))return value;if(value.startsWith("/"))return new URL(value,location.origin+location.pathname.replace(/[^/]*$/,"")).href;return CMS_RAW_BASE+value.replace(/^\.?\//,"");}
+function cmsImageUrl(value){
+ if(!value)return "";
+ if(/^https?:\/\//i.test(value))return value;
+ return new URL(
+  value.replace(/^\/+/,""),
+  CMS_RAW_BASE
+ ).href;
+ }
 async function getCMSFiles(folder){
  const url=`https://api.github.com/repos/${CMS_OWNER}/${CMS_REPO}/contents/${folder}?ref=${CMS_BRANCH}`;
  const res=await fetch(url,{headers:{Accept:"application/vnd.github+json"}});if(res.status===404)return[];if(!res.ok)throw new Error(`GitHub API ${res.status}`);
@@ -128,10 +135,12 @@ function safeMarkdown(md){
 function renderCMSArticles(){
  $("articleCount").textContent=`${cmsArticlesData.length} مقاله`;
  $("cmsArticles").innerHTML=cmsArticlesData.length?cmsArticlesData.map(a=>`<article class="review-card">${a.image?`<img class="article-card-image" src="${esc(cmsImageUrl(a.image))}" alt="${esc(a.title||"تصویر مقاله")}" loading="lazy">`:""}<div class="review-top"><h3>${esc(a.title||a.slug)}</h3><span class="label">${esc(a.category||"مقاله")}</span></div><p>${esc(a.description||"")}</p><button class="btn primary" type="button" data-open-article="${esc(a.slug)}">مطالعه مقاله</button></article>`).join(""):`<div class="empty">هنوز مقاله‌ای از پنل مدیریت منتشر نشده است.</div>`;
- $("cmsArticles").querySelectorAll("[data-open-article]").forEach(b=>b.addEventListener("click",()=>openCMSDetail("article",b.dataset.openArticle)));
+ $("cmsArticles").querySelectorAll("[data-open-article]").forEach(b=>b.addEventListener("click",()=>showDetail("article",b.dataset.openArticle)));
 }
 function showDetail(type,slug,push=true){
- const list=type==="article"?cmsArticlesData:cmsAnimeData,item=list.find(x=>x.slug===slug);if(!item)return false;
+ const list=type==="article"?cmsArticlesData:[...animeData,...cmsAnimeData];
+const item=list.find(x=>x.slug===slug);
+if(!item)return false;
  detailReturnHash=location.hash||"#discover";
  $("detailKicker").textContent=type==="article"?"EDITORIAL / ARTICLE":"ANIME ARCHIVE";
  $("detailTitle").textContent=item.title||item.fa||item.slug;
