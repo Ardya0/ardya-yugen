@@ -3,104 +3,199 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#100b0e">
+<meta name="theme-color" content="#10090d">
 <title>ARDYA YŪGEN | نقد و تحلیل انیمه</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap');
-:root{--bg:#100b0e;--panel:#191116;--panel2:#21151c;--red:#e43b4f;--wine:#681b30;--muted:#b9aab0;--line:#38232c;--white:#f7f0f2}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:"Vazirmatn","DM Sans",sans-serif}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
-header{position:sticky;top:0;z-index:10;background:#100b0eeF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-family:"DM Sans",sans-serif;direction:ltr;letter-spacing:1.8px;font-weight:800;font-size:21px}.brand span{color:var(--red)}.brand small{display:block;color:var(--muted);font:10px "DM Sans";letter-spacing:3px;margin-top:3px}.links{display:flex;gap:25px;color:#d4c7cc;font-size:13px}.links a:hover{color:var(--red)}.nav-actions{display:flex;gap:10px;align-items:center}.btn{border:1px solid var(--line);background:transparent;color:var(--white);padding:10px 16px;border-radius:4px;cursor:pointer;font-size:12px}.btn.primary{background:var(--red);border-color:var(--red);font-weight:700}.btn:hover{transform:translateY(-1px);filter:brightness(1.12)}.lang{font-family:"DM Sans";direction:ltr}
-.hero{padding:70px 0 54px;background:radial-gradient(ellipse at 82% 25%,#59182c66,transparent 42%),linear-gradient(110deg,#100b0e 35%,#1d1018 100%);border-bottom:1px solid var(--line);position:relative;overflow:hidden}.hero:after{content:"幽玄";position:absolute;left:4%;top:10px;font-size:180px;color:#ffffff08;font-weight:800;pointer-events:none}.eyebrow{color:#f06b7a;font-size:11px;letter-spacing:3px;font-family:"DM Sans";direction:ltr}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;z-index:1}.hero h1{font-size:clamp(34px,5vw,62px);line-height:1.2;margin:16px 0}.hero h1 em{font-style:normal;color:var(--red)}.hero p{color:var(--muted);line-height:2;font-size:14px;max-width:560px}.hero-cta{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}.feature-art{height:340px;border:1px solid #6c263c;border-radius:6px;position:relative;overflow:hidden;background:linear-gradient(145deg,#32121f,#130d12 55%,#5a172b)}.sun{position:absolute;width:190px;height:190px;border-radius:50%;background:linear-gradient(145deg,#fa5364,#a20e2e);right:24%;top:42px;box-shadow:0 0 90px #e43b4f55}.mount{position:absolute;bottom:-2px;width:0;height:0;border-left:190px solid transparent;border-right:190px solid transparent;border-bottom:170px solid #1a1118}.mount.m2{left:-50px;border-left-width:240px;border-right-width:240px;border-bottom-color:#0e0a0d}.mount.m3{right:-70px;border-left-width:230px;border-right-width:230px;border-bottom-color:#28121c}.art-caption{position:absolute;bottom:22px;left:22px;direction:ltr;font:700 12px "DM Sans";letter-spacing:3px;color:#f5dce2}
-.section{padding:54px 0}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:24px;gap:16px}.section-head h2{margin:0;font-size:24px}.section-head p{margin:7px 0 0;color:var(--muted);font-size:12px}.kicker{color:var(--red);font:11px "DM Sans";letter-spacing:2px;direction:ltr}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.anime-card{background:var(--panel);border:1px solid var(--line);border-radius:5px;overflow:hidden;transition:.25s}.anime-card:hover{transform:translateY(-5px);border-color:#873148}.poster{height:205px;position:relative;overflow:hidden;display:flex;align-items:end;padding:18px;background:linear-gradient(140deg,#38202d,#111018)}.poster:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,#e43b4f88,transparent 28%),linear-gradient(0deg,#0d090de8,transparent 70%)}.poster .jp{position:absolute;right:20px;top:10px;font-size:66px;color:#ffffff24;font-weight:800}.poster strong{position:relative;font-size:23px;text-shadow:0 2px 8px #000}.poster.p2{background:linear-gradient(130deg,#142c34,#10141b)}.poster.p2:before{background:radial-gradient(circle at 70% 30%,#63a9b388,transparent 30%),linear-gradient(0deg,#0d090de8,transparent 70%)}.poster.p3{background:linear-gradient(130deg,#372c17,#19120e)}.poster.p3:before{background:radial-gradient(circle at 70% 30%,#d49c4588,transparent 30%),linear-gradient(0deg,#0d090de8,transparent 70%)}.card-body{padding:17px}.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.score{color:#ffbd69;font-family:"DM Sans";direction:ltr}.card-body h3{margin:12px 0 7px;font-size:17px}.card-body p{margin:0;color:var(--muted);font-size:12px;line-height:1.9}.tags{display:flex;gap:7px;margin-top:14px;flex-wrap:wrap}.tag{border:1px solid var(--line);padding:4px 8px;color:#cbb9c0;font-size:10px;border-radius:2px}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:22px}.editorial{padding:26px;background:linear-gradient(135deg,#25131c,#171015);border:1px solid var(--line)}.editorial h3{font-size:20px;margin:9px 0}.editorial p{color:var(--muted);font-size:13px;line-height:2}.editorial .read{color:#f16a7b;font-size:12px}
-.review-box{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:5px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#d9cbd0}.field input,.field textarea,.field select{background:#100b0e;border:1px solid var(--line);color:var(--white);padding:12px;border-radius:3px;outline:none}.field textarea{min-height:110px;resize:vertical}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--red)}.review-list{display:grid;gap:12px;margin-top:20px}.review-item{border:1px solid var(--line);padding:16px;background:#140e12}.review-item strong{font-size:14px}.review-item p{font-size:12px;line-height:1.9;color:var(--muted)}.review-item small{color:#f4b65f}
-footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.notice{font-size:10px;color:#8f7e85;margin-top:12px}
-[dir="ltr"] .links,[dir="ltr"] .section-head,[dir="ltr"] .meta{text-align:left}
-@media(max-width:800px){.links{display:none}.hero-grid{grid-template-columns:1fr}.feature-art{height:260px}.grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}}
-@media(max-width:540px){.wrap{width:min(100% - 28px,1160px)}.nav{height:66px}.brand{font-size:17px}.nav-actions .btn{padding:8px 10px}.hero{padding:48px 0}.grid{grid-template-columns:1fr}.poster{height:190px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.section{padding:40px 0}.hero h1{font-size:37px}}
-</style>
-
-<meta name="description" content="ARDYA YŪGEN؛ مجله‌ای برای نقد و تحلیل انیمه، شخصیت‌پردازی، جهان‌سازی و مفاهیم فلسفی. نقدهای مستقل از نگاه مخاطبان.">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="description" content="ARDYA YŪGEN؛ مجله فارسی نقد و تحلیل انیمه، شخصیت‌پردازی، جهان‌سازی و روایت.">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="ARDYA YŪGEN">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ARDYA YŪGEN | نقد و تحلیل انیمه">
-<meta property="og:description" content="فراتر از تصویر، عمق داستان؛ نقد، تحلیل شخصیت و گفت‌وگو درباره انیمه.">
+<meta property="og:title" content="ARDYA YŪGEN | Anime, Beyond the Surface">
+<meta property="og:description" content="فراتر از تصویر، عمق داستان؛ نقد و تحلیل انیمه.">
 <meta property="og:site_name" content="ARDYA YŪGEN">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ARDYA YŪGEN | Anime, Beyond the Surface">
-<meta name="twitter:description" content="مجله تخصصی نقد و تحلیل انیمه به فارسی و انگلیسی.">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#10090d;--panel:#191016;--panel2:#21131b;--red:#e43b50;--red2:#a91f3d;--wine:#65182f;--muted:#b9aab1;--line:#38232d;--white:#f8f1f3;--gold:#f3bd72}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--white);font-family:"Vazirmatn",sans-serif}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button{cursor:pointer}.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:#10090dec;border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font:800 21px "DM Sans",sans-serif;letter-spacing:1.5px;direction:ltr;white-space:nowrap}.brand span{color:var(--red)}.brand small{display:block;color:var(--muted);font:10px "DM Sans";letter-spacing:3px;margin-top:3px}.links{display:flex;gap:22px;color:#d9cbd1;font-size:12px}.links a:hover,.text-link:hover{color:var(--red)}.nav-actions{display:flex;align-items:center;gap:9px}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:transparent;color:var(--white);padding:10px 15px;border-radius:3px;font-size:12px;transition:.2s}.btn:hover{border-color:var(--red);transform:translateY(-2px)}.btn.primary{background:var(--red);border-color:var(--red);font-weight:700}.lang{font-family:"DM Sans";direction:ltr}
+.hero{position:relative;overflow:hidden;padding:70px 0 62px;background:radial-gradient(ellipse at 82% 35%,#751b3866,transparent 42%),linear-gradient(115deg,#10090d,#21101a);border-bottom:1px solid var(--line)}.hero:after{content:"幽玄";position:absolute;left:4%;top:0;font-size:190px;font-weight:800;color:#fff;opacity:.035;pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center;position:relative;z-index:1}.eyebrow,.kicker{font:11px "DM Sans";letter-spacing:2.5px;color:#f07887;direction:ltr}.hero h1{font-size:clamp(36px,5vw,64px);line-height:1.25;margin:17px 0}.hero h1 em{font-style:normal;color:var(--red)}.hero p{max-width:570px;color:var(--muted);font-size:14px;line-height:2.2}.hero-cta{display:flex;gap:11px;flex-wrap:wrap;margin-top:26px}.hero-note{margin-top:24px;color:#9e8992;font-size:11px}.feature-art{height:390px;position:relative;overflow:hidden;border:1px solid #6d2a40;border-radius:5px;background:linear-gradient(145deg,#32111f,#100b10 65%,#54172d);box-shadow:0 25px 80px #0008}.feature-art img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;opacity:.88}.feature-art:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#10090df2)}.art-caption{position:absolute;z-index:2;bottom:22px;left:22px;direction:ltr;font:700 11px "DM Sans";letter-spacing:2.5px;color:#f9e9ed;text-shadow:0 2px 8px #000}
+.section{padding:58px 0}.section.alt{background:#140d12;border-top:1px solid #261820;border-bottom:1px solid #261820}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:25px}.section-head h2{font-size:25px;margin:8px 0 5px}.section-head p{margin:0;color:var(--muted);font-size:12px;line-height:1.9}.text-link{color:#f07887;font-size:12px;white-space:nowrap}.tools{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}.tools input,.tools select{background:var(--panel);color:var(--white);border:1px solid var(--line);padding:11px 13px;border-radius:3px;outline:none}.tools input{flex:1;min-width:190px}.tools select{min-width:150px}.tools input:focus,.tools select:focus{border-color:var(--red)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.anime-card{background:var(--panel);border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:.22s}.anime-card:hover{transform:translateY(-4px);border-color:#873149}.poster{height:175px;display:flex;align-items:end;padding:17px;position:relative;overflow:hidden;background:radial-gradient(circle at 72% 25%,#e43b5066,transparent 28%),linear-gradient(140deg,#442031,#111016)}.poster:before{content:attr(data-mark);position:absolute;right:17px;top:-8px;font-size:86px;font-weight:800;color:#ffffff1c}.poster:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#0b080cf2)}.poster strong{z-index:1;position:relative;font:800 19px "DM Sans";direction:ltr;text-shadow:0 2px 8px #000}.card-body{padding:15px}.meta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:10px}.score{color:var(--gold);font:700 12px "DM Sans";direction:ltr;white-space:nowrap}.card-body h3{font-size:16px;margin:10px 0 6px}.card-body p{font-size:11px;color:var(--muted);line-height:1.9;margin:0}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.tag{border:1px solid var(--line);padding:3px 7px;color:#d0bdc5;font-size:9px;border-radius:2px}.empty{grid-column:1/-1;color:var(--muted);padding:25px;border:1px dashed var(--line);text-align:center}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.editorial{padding:25px;background:linear-gradient(135deg,#28131e,#171016);border:1px solid var(--line);min-height:190px}.editorial h3{font-size:19px;margin:10px 0}.editorial p{font-size:12px;color:var(--muted);line-height:2}.editorial .text-link{display:inline-block;margin-top:7px}
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.review-card{padding:19px;background:var(--panel);border:1px solid var(--line)}.review-top{display:flex;justify-content:space-between;gap:12px;align-items:start}.review-card h3{font-size:15px;margin:0 0 8px}.review-card p{font-size:12px;line-height:2;color:var(--muted);margin:10px 0}.review-card small{font-size:10px;color:var(--gold)}.label{font-size:9px;color:#f07887;border:1px solid #64243a;padding:3px 7px;white-space:nowrap}
+.review-box{background:var(--panel);border:1px solid var(--line);padding:23px;border-radius:4px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:11px;color:#decfd5}.field input,.field textarea,.field select{background:#10090d;border:1px solid var(--line);color:var(--white);padding:11px;border-radius:3px;outline:none}.field textarea{min-height:120px;resize:vertical}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--red)}.notice{font-size:10px;color:#9b8991;line-height:1.9;margin-top:12px}.community-list{display:grid;gap:11px;margin-top:20px}.user-review{padding:15px;border:1px solid var(--line);background:#140d12}.user-review strong{font-size:13px}.user-review p{font-size:12px;color:var(--muted);line-height:1.9}.user-review small{color:var(--gold);font-size:10px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.social-note{max-width:600px;line-height:1.9}
+[dir="ltr"] body{text-align:left}[dir="ltr"] .links{direction:ltr}[dir="ltr"] .section-head,[dir="ltr"] .meta{ text-align:left}
+@media(max-width:850px){.links{display:none}.hero-grid{grid-template-columns:1fr}.feature-art{height:300px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.wrap{width:calc(100% - 26px)}.nav{height:66px}.brand{font-size:17px}.brand small{font-size:8px}.nav-actions .btn{padding:8px 10px}.hero{padding:48px 0}.hero h1{font-size:39px}.feature-art{height:245px}.section{padding:42px 0}.section-head{align-items:start;flex-direction:column}.grid,.split,.review-grid{grid-template-columns:1fr}.poster{height:190px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.tools input{min-width:100%}}
+</style>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "ARDYA YŪGEN",
-  "alternateName": "Ardya Yugen",
-  "description": "مجله‌ای برای نقد و تحلیل انیمه، شخصیت‌پردازی، جهان‌سازی و مفاهیم داستانی.",
-  "inLanguage": ["fa", "en"]
-}
+{"@context":"https://schema.org","@type":"WebSite","name":"ARDYA YŪGEN","url":"https://ardya0.github.io/ardya-yugen/","description":"مجله نقد و تحلیل انیمه","inLanguage":["fa","en"]}
 </script>
-
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#">ARDYA <span>YŪGEN</span><small>ANIME • BEYOND THE SURFACE</small></a>
-<nav class="links"><a href="#reviews" data-fa="نقدها" data-en="Reviews">نقدها</a><a href="#analysis" data-fa="تحلیل‌ها" data-en="Analysis">تحلیل‌ها</a><a href="#discover" data-fa="کشف انیمه" data-en="Discover">کشف انیمه</a><a href="#community" data-fa="جامعه کاربران" data-en="Community">جامعه کاربران</a><a href="#account" data-fa="حساب کاربری" data-en="Profile">حساب کاربری</a></nav>
-<div class="nav-actions"><button class="btn lang" id="langBtn">EN</button><a class="btn primary" href="#community" data-fa="ثبت نقد" data-en="Write a review">ثبت نقد</a></div>
+<nav class="links" aria-label="ناوبری">
+<a href="#discover" data-fa="کشف انیمه" data-en="Discover">کشف انیمه</a>
+<a href="#reviews" data-fa="نقدها" data-en="Reviews">نقدها</a>
+<a href="#analysis" data-fa="تحلیل‌ها" data-en="Analysis">تحلیل‌ها</a>
+<a href="#community" data-fa="ارسال نقد" data-en="Write a review">ارسال نقد</a>
+</nav>
+<div class="nav-actions"><button class="btn lang" id="langBtn" type="button">EN</button><a class="btn primary" href="#discover" data-fa="شروع کاوش" data-en="Explore">شروع کاوش</a></div>
 </div></header>
 <main>
 <section class="hero"><div class="wrap hero-grid">
-<div><div class="eyebrow">アルディア・幽玄 / THE ART OF ANIME</div><h1 data-fa="فراتر از تصویر،<br><em>عمقِ داستان</em>" data-en="Beyond the frame,<br><em>within the story</em>">فراتر از تصویر،<br><em>عمقِ داستان</em></h1>
-<p data-fa="اینجا انیمه فقط تماشا نمی‌شود؛ درباره روایت، شخصیت‌ها، جهان‌سازی و معناهای پنهانش گفت‌وگو می‌کنیم. نقدهایی از نگاه مخاطبان، برای مخاطبان." data-en="Anime is more than something to watch. We explore storytelling, character, world-building and hidden meaning — reviews by fans, for fans.">اینجا انیمه فقط تماشا نمی‌شود؛ درباره روایت، شخصیت‌ها، جهان‌سازی و معناهای پنهانش گفت‌وگو می‌کنیم. نقدهایی از نگاه مخاطبان، برای مخاطبان.</p>
-<div class="hero-cta"><a class="btn primary" href="#discover" data-fa="کاوش در دنیای انیمه" data-en="Explore anime">کاوش در دنیای انیمه</a><a class="btn" href="#community" data-fa="نظر خودت را بنویس" data-en="Share your perspective">نظر خودت را بنویس</a></div></div>
-<div class="feature-art"><div class="sun"></div><div class="mount"></div><div class="mount m2"></div><div class="mount m3"></div><div class="art-caption">静寂の中に、物語がある。</div></div>
-</div></section>
-<section class="section" id="discover"><div class="wrap"><div class="section-head"><div><div class="kicker">EDITOR'S SELECTION</div><h2 data-fa="برای شروعِ تماشا" data-en="Where to begin">برای شروعِ تماشا</h2><p data-fa="چند جهان داستانی برای ورود به بحث." data-en="A few story worlds to start the conversation.">چند جهان داستانی برای ورود به بحث.</p></div><a class="read" href="#community" data-fa="همه نقدها ←" data-en="All reviews →">همه نقدها ←</a></div>
-<div class="grid">
-<article class="anime-card"><div class="poster"><span class="jp">進</span><strong>ATTACK ON TITAN</strong></div><div class="card-body"><div class="meta"><span>Action · Drama</span><span class="score">9.1 / 10</span></div><h3>هجوم به تایتان</h3><p data-fa="روایتی درباره آزادی، ترس و مرزهای اخلاق؛ داستانی که با هر افشاگری معنای تازه‌ای پیدا می‌کند." data-en="A story about freedom, fear and moral boundaries — one that changes meaning with every revelation.">روایتی درباره آزادی، ترس و مرزهای اخلاق؛ داستانی که با هر افشاگری معنای تازه‌ای پیدا می‌کند.</p><div class="tags"><span class="tag">روان‌شناختی</span><span class="tag">معمایی</span></div></div></article>
-<article class="anime-card"><div class="poster p2"><span class="jp">葬</span><strong>FRIEREN</strong></div><div class="card-body"><div class="meta"><span>Fantasy · Adventure</span><span class="score">9.3 / 10</span></div><h3>فریرن: فراتر از پایان سفر</h3><p data-fa="تأملی آرام درباره زمان، خاطره و معنای شناختن آدم‌ها؛ فانتزی‌ای با قلبی انسانی." data-en="A quiet meditation on time, memory and understanding others — a fantasy with a human heart.">تأملی آرام درباره زمان، خاطره و معنای شناختن آدم‌ها؛ فانتزی‌ای با قلبی انسانی.</p><div class="tags"><span class="tag">فلسفی</span><span class="tag">درام</span></div></div></article>
-<article class="anime-card"><div class="poster p3"><span class="jp">鋼</span><strong>FULLMETAL ALCHEMIST</strong></div><div class="card-body"><div class="meta"><span>Adventure · Drama</span><span class="score">9.2 / 10</span></div><h3>کیمیاگر تمام‌فلزی: برادری</h3><p data-fa="جهانی منسجم با پرسش‌هایی درباره بهای انتخاب، مسئولیت و انسانیت." data-en="A tightly built world asking what choices cost, and what it means to be human.">جهانی منسجم با پرسش‌هایی درباره بهای انتخاب، مسئولیت و انسانیت.</p><div class="tags"><span class="tag">جهان‌سازی</span><span class="tag">ماجراجویی</span></div></div></article>
-</div></div></section>
-<section class="section" id="analysis"><div class="wrap"><div class="section-head"><div><div class="kicker">GO DEEPER</div><h2 data-fa="فراتر از داستان" data-en="Beyond the plot">فراتر از داستان</h2><p data-fa="نگاه دقیق‌تر به آنچه زیر سطح روایت پنهان است." data-en="A closer look at what lies beneath the narrative.">نگاه دقیق‌تر به آنچه زیر سطح روایت پنهان است.</p></div></div>
-<div class="split"><article class="editorial"><div class="kicker">CHARACTER STUDY</div><h3 data-fa="شخصیت؛ آینه یا معما؟" data-en="Character: mirror or mystery?">شخصیت؛ آینه یا معما؟</h3><p data-fa="یک شخصیت خوب فقط مجموعه‌ای از ویژگی‌ها نیست؛ تضادها، انتخاب‌ها و تغییرات اوست که جهان داستان را زنده می‌کند." data-en="A compelling character is more than a list of traits. Contradictions, choices and change bring a story world to life.">یک شخصیت خوب فقط مجموعه‌ای از ویژگی‌ها نیست؛ تضادها، انتخاب‌ها و تغییرات اوست که جهان داستان را زنده می‌کند.</p><a class="read" href="#community" data-fa="به گفت‌وگو بپیوند ←" data-en="Join the discussion →">به گفت‌وگو بپیوند ←</a></article>
-<article class="editorial"><div class="kicker">THEMATIC READING</div><h3 data-fa="فلسفه در جهان‌های خیالی" data-en="Philosophy in imagined worlds">فلسفه در جهان‌های خیالی</h3><p data-fa="از هویت و آزادی تا اخلاق و تنهایی؛ انیمه می‌تواند پرسش‌هایی جدی را در قالب داستان مطرح کند." data-en="From identity and freedom to ethics and loneliness, anime can raise serious questions through fiction.">از هویت و آزادی تا اخلاق و تنهایی؛ انیمه می‌تواند پرسش‌هایی جدی را در قالب داستان مطرح کند.</p><a class="read" href="#community" data-fa="دیدگاهت را بنویس ←" data-en="Share your thoughts →">دیدگاهت را بنویس ←</a></article></div></div></section>
-<section class="section" id="reviews"><div class="wrap"><div class="section-head"><div><div class="kicker">COMMUNITY VOICES</div><h2 data-fa="صدای مخاطبان" data-en="Community reviews">صدای مخاطبان</h2><p data-fa="نقدها و برداشت‌هایی که توسط کاربران این جامعه ثبت می‌شوند." data-en="Reviews and perspectives shared by the community.">نقدها و برداشت‌هایی که توسط کاربران این جامعه ثبت می‌شوند.</p></div></div><div id="reviewList" class="review-list"><div class="review-item"><strong>نمونه نقد — نگاه تازه به روایت</strong><p>این بخش با نقدهای واقعی کاربران پر می‌شود. برای انتشار دیدگاهت از فرم پایین استفاده کن.</p><small>ARDYA YŪGEN · نمونه نمایشی</small></div></div></div></section>
-<section class="section" id="community"><div class="wrap"><div class="section-head"><div><div class="kicker">YOUR VOICE MATTERS</div><h2 data-fa="نقد خودت را منتشر کن" data-en="Publish your review">نقد خودت را منتشر کن</h2><p data-fa="دیدگاهت را محترمانه و با دلیل بنویس؛ اینجا هر مخاطبی می‌تواند بخشی از گفت‌وگو باشد." data-en="Write thoughtfully and respectfully. Every viewer can contribute to the conversation.">دیدگاهت را محترمانه و با دلیل بنویس؛ اینجا هر مخاطبی می‌تواند بخشی از گفت‌وگو باشد.</p></div></div>
-<div class="review-box"><form id="reviewForm" class="form-grid"><div class="field"><label for="username">نام نمایشی</label><input id="username" required maxlength="30" placeholder="مثلاً YūgenFan"></div><div class="field"><label for="anime">نام انیمه</label><input id="anime" required maxlength="70" placeholder="نام انیمه‌ای که نقد می‌کنی"></div><div class="field"><label for="rating">امتیاز شما</label><select id="rating"><option value="10">10 / 10</option><option value="9">9 / 10</option><option value="8">8 / 10</option><option value="7">7 / 10</option><option value="6">6 / 10</option><option value="5">5 / 10</option><option value="4">4 / 10</option><option value="3">3 / 10</option><option value="2">2 / 10</option><option value="1">1 / 10</option></select></div><div class="field"><label for="spoiler">وضعیت اسپویل</label><select id="spoiler"><option>بدون اسپویل</option><option>دارای اسپویل</option></select></div><div class="field full"><label for="body">متن نقد</label><textarea id="body" required minlength="20" maxlength="1800" placeholder="از داستان، شخصیت‌پردازی، موسیقی یا هر چیزی که برایت مهم است بنویس..."></textarea></div><div class="field full"><button class="btn primary" type="submit">انتشار نقد در این پیش‌نمایش</button><div class="notice">نسخه نمایشی: نقدها فقط در همین مرورگر ذخیره می‌شوند. برای انتشار عمومی واقعی، به سرور، پایگاه داده و سامانه ورود کاربران نیاز است.</div></div></form></div></div></section>
-<div class="feature-art">
-  <img
-    src="tokyo-ghoul.jpg"
-    alt="Tokyo Ghoul - Kaneki"
-    style="width:100%;height:100%;object-fit:cover;object-position:center;"
-  >
+<div>
+<div class="eyebrow">アルディア・幽玄 / THE ART OF ANIME</div>
+<h1 data-fa="فراتر از تصویر،<br><em>عمقِ داستان</em>" data-en="Beyond the frame,<br><em>within the story</em>">فراتر از تصویر،<br><em>عمقِ داستان</em></h1>
+<p data-fa="اینجا انیمه فقط تماشا نمی‌شود؛ روایت، شخصیت‌ها، جهان‌سازی و معناهای پنهان را بررسی می‌کنیم. از نقدهای تحریریه تا دیدگاه مخاطبان، هر داستان دریچه‌ای برای گفت‌وگوست." data-en="Anime is more than something to watch. We explore storytelling, characters, world-building and hidden meanings — every story is an invitation to think.">اینجا انیمه فقط تماشا نمی‌شود؛ روایت، شخصیت‌ها، جهان‌سازی و معناهای پنهان را بررسی می‌کنیم. از نقدهای تحریریه تا دیدگاه مخاطبان، هر داستان دریچه‌ای برای گفت‌وگوست.</p>
+<div class="hero-cta"><a class="btn primary" href="#discover" data-fa="دیدن مجموعه انیمه‌ها" data-en="Explore the anime collection">دیدن مجموعه انیمه‌ها</a><a class="btn" href="#reviews" data-fa="خواندن نقدها" data-en="Read reviews">خواندن نقدها</a></div>
+<div class="hero-note" data-fa="یک مجله مستقل برای کسانی که به لایه‌های پنهان داستان اهمیت می‌دهند." data-en="An independent journal for viewers who look beneath the surface.">یک مجله مستقل برای کسانی که به لایه‌های پنهان داستان اهمیت می‌دهند.</div>
 </div>
-<section class="section" id="account"><div class="wrap"><div class="section-head"><div><div class="kicker">MEMBER SPACE</div><h2 data-fa="فضای اعضای ARDYA" data-en="ARDYA member space">فضای اعضای ARDYA</h2><p data-fa="یک نمای اولیه از حساب کاربری و فعالیت‌های جامعه." data-en="A first look at member profiles and community activity.">یک نمای اولیه از حساب کاربری و فعالیت‌های جامعه.</p></div></div>
+<div class="feature-art">
+<img src="Tokyo_ghoul.jpj" alt="تصویر شاخص Tokyo Ghoul" onerror="this.style.display='none'">
+<div class="art-caption">TOKYO GHOUL — THE QUESTION OF IDENTITY</div>
+</div>
+</div></section>
+
+<section class="section" id="discover"><div class="wrap">
+<div class="section-head"><div><div class="kicker">THE ANIME ARCHIVE</div><h2 data-fa="کتابخانه انیمه‌ها" data-en="Anime library">کتابخانه انیمه‌ها</h2><p data-fa="از آثار روان‌شناختی تا فانتزی، ماجراجویی و درام؛ جهان بعدی‌ات را پیدا کن." data-en="From psychological stories to fantasy, adventure and drama — find your next world.">از آثار روان‌شناختی تا فانتزی، ماجراجویی و درام؛ جهان بعدی‌ات را پیدا کن.</p></div><span class="text-link" id="animeCount">۳۰ عنوان</span></div>
+<div class="tools">
+<input id="animeSearch" type="search" placeholder="نام انیمه را جست‌وجو کن..." aria-label="جست‌وجوی انیمه">
+<select id="genreFilter" aria-label="فیلتر ژانر"><option value="all">همه ژانرها</option><option>اکشن</option><option>درام</option><option>فانتزی</option><option>روان‌شناختی</option><option>معمایی</option><option>علمی‌تخیلی</option><option>ورزشی</option><option>عاشقانه</option><option>ماجراجویی</option></select>
+</div>
+<div class="grid" id="animeGrid"></div>
+</div></section>
+
+<section class="section alt" id="analysis"><div class="wrap">
+<div class="section-head"><div><div class="kicker">GO DEEPER</div><h2 data-fa="فراتر از داستان" data-en="Beyond the plot">فراتر از داستان</h2><p data-fa="گاهی مهم‌ترین بخش یک انیمه، چیزی است که مستقیم گفته نمی‌شود." data-en="Sometimes the most important part of a story is what it never says directly.">گاهی مهم‌ترین بخش یک انیمه، چیزی است که مستقیم گفته نمی‌شود.</p></div></div>
 <div class="split">
-<div class="review-box"><h3 style="margin-top:0">ساخت پروفایل نمایشی</h3><form id="profileForm" class="form-grid">
-<div class="field"><label for="profileName">نام نمایشی</label><input id="profileName" maxlength="30" required placeholder="نام کاربری"></div>
-<div class="field"><label for="favoriteGenre">ژانر موردعلاقه</label><select id="favoriteGenre"><option>روان‌شناختی</option><option>فانتزی</option><option>درام</option><option>اکشن</option><option>علمی‌تخیلی</option><option>معمایی</option></select></div>
-<div class="field full"><label for="profileBio">درباره من</label><textarea id="profileBio" maxlength="240" placeholder="چه چیزی در انیمه برایت مهم است؟"></textarea></div>
-<div class="field full"><button class="btn primary" type="submit">ذخیره پروفایل نمایشی</button></div>
-</form><div id="profileView" class="notice">هنوز پروفایلی در این مرورگر ذخیره نشده است.</div></div>
-<div class="editorial"><div class="kicker">COMMUNITY GUIDELINES</div><h3>گفت‌وگوی خوب، نقد بهتر</h3><p>۱. به نظرهای متفاوت احترام بگذار.</p><p>۲. برای اسپویل، هشدار روشن بنویس.</p><p>۳. نقد را با دلیل و مثال همراه کن.</p><p>۴. به‌جای حمله به افراد، درباره اثر صحبت کن.</p><p class="notice">حساب‌ها و پروفایل‌ها در این پیش‌نمایش فقط روی همین دستگاه ذخیره می‌شوند؛ ورود امن و حساب عمومی هنوز به سرور نیاز دارد.</p></div>
+<article class="editorial"><div class="kicker">CHARACTER STUDY</div><h3 data-fa="کانکی؛ هویت میان دو جهان" data-en="Kaneki: identity between two worlds">کانکی؛ هویت میان دو جهان</h3><p data-fa="Tokyo Ghoul را می‌توان روایتی درباره تعلق، طردشدن و ساختن هویت دانست؛ جایی که مرز میان انسان و غول، به‌تدریج به پرسشی اخلاقی و شخصی تبدیل می‌شود." data-en="Tokyo Ghoul explores belonging, rejection and identity, turning the boundary between human and ghoul into a personal and moral question.">Tokyo Ghoul را می‌توان روایتی درباره تعلق، طردشدن و ساختن هویت دانست؛ جایی که مرز میان انسان و غول، به‌تدریج به پرسشی اخلاقی و شخصی تبدیل می‌شود.</p><a class="text-link" href="#reviews" data-fa="خواندن نقد توکیو غول ←" data-en="Read the Tokyo Ghoul review →">خواندن نقد توکیو غول ←</a></article>
+<article class="editorial"><div class="kicker">PHILOSOPHY & FICTION</div><h3 data-fa="آزادی؛ رؤیا یا مسئولیت؟" data-en="Freedom: dream or responsibility?">آزادی؛ رؤیا یا مسئولیت؟</h3><p data-fa="در آثاری مانند Attack on Titan، آزادی فقط یک هدف قهرمانانه نیست؛ مفهومی پیچیده است که با انتخاب، ترس و مسئولیت گره می‌خورد." data-en="In works like Attack on Titan, freedom is not just a heroic goal; it is tangled with choice, fear and responsibility.">در آثاری مانند Attack on Titan، آزادی فقط یک هدف قهرمانانه نیست؛ مفهومی پیچیده است که با انتخاب، ترس و مسئولیت گره می‌خورد.</p><a class="text-link" href="#discover" data-fa="کاوش در آرشیو ←" data-en="Explore the archive →">کاوش در آرشیو ←</a></article>
 </div></div></section>
+
+<section class="section" id="reviews"><div class="wrap">
+<div class="section-head"><div><div class="kicker">EDITORIAL REVIEWS</div><h2 data-fa="نقدهای تحریریه" data-en="Editorial reviews">نقدهای تحریریه</h2><p data-fa="یادداشت‌ها و برداشت‌های تحلیلی کوتاه؛ نقدهای این بخش نمونه‌های تحریریه‌اند، نه نظر کاربران واقعی." data-en="Short critical essays. These are editorial samples, not real user submissions.">یادداشت‌ها و برداشت‌های تحلیلی کوتاه؛ نقدهای این بخش نمونه‌های تحریریه‌اند، نه نظر کاربران واقعی.</p></div></div>
+<div class="review-grid" id="editorialReviews"></div>
+</div></section>
+
+<section class="section alt" id="community"><div class="wrap">
+<div class="section-head"><div><div class="kicker">YOUR VOICE MATTERS</div><h2 data-fa="دیدگاهت را ثبت کن" data-en="Share your perspective">دیدگاهت را ثبت کن</h2><p data-fa="نقدت را با دلیل بنویس و به گفت‌وگو اضافه کن." data-en="Write a thoughtful review and add your voice to the conversation.">نقدت را با دلیل بنویس و به گفت‌وگو اضافه کن.</p></div></div>
+<div class="review-box"><form id="reviewForm" class="form-grid">
+<div class="field"><label for="username" data-fa="نام نمایشی" data-en="Display name">نام نمایشی</label><input id="username" required maxlength="30" placeholder="YūgenFan"></div>
+<div class="field"><label for="anime" data-fa="نام انیمه" data-en="Anime title">نام انیمه</label><input id="anime" required maxlength="70" placeholder="Tokyo Ghoul"></div>
+<div class="field"><label for="rating" data-fa="امتیاز" data-en="Rating">امتیاز</label><select id="rating"><option value="10">10 / 10</option><option value="9">9 / 10</option><option value="8">8 / 10</option><option value="7">7 / 10</option><option value="6">6 / 10</option><option value="5">5 / 10</option><option value="4">4 / 10</option><option value="3">3 / 10</option><option value="2">2 / 10</option><option value="1">1 / 10</option></select></div>
+<div class="field"><label for="spoiler" data-fa="وضعیت اسپویل" data-en="Spoiler status">وضعیت اسپویل</label><select id="spoiler"><option>بدون اسپویل</option><option>دارای اسپویل</option></select></div>
+<div class="field full"><label for="reviewBody" data-fa="متن نقد" data-en="Your review">متن نقد</label><textarea id="reviewBody" required minlength="20" maxlength="1800" placeholder="درباره داستان، شخصیت‌پردازی، موسیقی یا پیام اثر بنویس..."></textarea></div>
+<div class="field full"><button class="btn primary" type="submit" data-fa="ثبت در همین مرورگر" data-en="Save on this device">ثبت در همین مرورگر</button><p class="notice" data-fa="توجه: این نسخه آزمایشی است. نقدها فقط در مرورگر همین دستگاه ذخیره می‌شوند و برای نمایش عمومی به همه کاربران، بعداً باید سامانه حساب کاربری و پایگاه داده راه‌اندازی شود." data-en="Note: This is a demo. Reviews are saved only in this browser. Public submissions will require user accounts and a database.">توجه: این نسخه آزمایشی است. نقدها فقط در مرورگر همین دستگاه ذخیره می‌شوند و برای نمایش عمومی به همه کاربران، بعداً باید سامانه حساب کاربری و پایگاه داده راه‌اندازی شود.</p></div>
+</form></div>
+<div class="community-list" id="communityReviews"></div>
+</div></section>
 </main>
-<footer><div class="wrap foot"><div><div class="brand">ARDYA <span>YŪGEN</span></div><div class="notice">Anime, beyond the surface.</div></div><div>© 2026 ARDYA YŪGEN · ساخته‌شده برای دوست‌داران روایت و انیمه</div></div></footer>
+<footer><div class="wrap foot"><div><div class="brand">ARDYA <span>YŪGEN</span></div><div class="notice">ANIME • BEYOND THE SURFACE</div></div><div class="social-note" data-fa="ARDYA YŪGEN یک پروژه مستقل برای نقد، تحلیل و گفت‌وگو درباره انیمه است. امتیازهای آرشیو، امتیازهای تحریریه و نمونه‌ای هستند و لزوماً امتیاز رسمی یا میانگین کاربران نیستند." data-en="ARDYA YŪGEN is an independent anime criticism and discussion project. Archive scores are editorial sample ratings, not official or community averages.">ARDYA YŪGEN یک پروژه مستقل برای نقد، تحلیل و گفت‌وگو درباره انیمه است. امتیازهای آرشیو، امتیازهای تحریریه و نمونه‌ای هستند و لزوماً امتیاز رسمی یا میانگین کاربران نیستند.</div><div>© 2026 ARDYA YŪGEN</div></div></footer>
+
 <script>
-const form=document.getElementById('reviewForm'), list=document.getElementById('reviewList');
-function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function loadReviews(){let items=[];try{items=JSON.parse(localStorage.getItem('ardyaReviews')||'[]')}catch{};items.forEach(addReview)}
-function addReview(r){const el=document.createElement('article');el.className='review-item';el.innerHTML=`<strong>${escapeHTML(r.anime)} — ${escapeHTML(r.name)}</strong><p>${escapeHTML(r.body).replace(/\n/g,'<br>')}</p><small>★ ${r.rating}/10 · ${escapeHTML(r.spoiler)}</small>`;list.prepend(el)}
-form.addEventListener('submit',e=>{e.preventDefault();const r={name:username.value.trim(),anime:anime.value.trim(),rating:rating.value,spoiler:spoiler.value,body:body.value.trim()};if(!r.name||!r.anime||r.body.length<20)return;addReview(r);let items=[];try{items=JSON.parse(localStorage.getItem('ardyaReviews')||'[]')}catch{};items.unshift(r);localStorage.setItem('ardyaReviews',JSON.stringify(items.slice(0,40)));form.reset();});
-loadReviews();
+const animeData = [
+{en:"Tokyo Ghoul",fa:"توکیو غول",genre:"روان‌شناختی",score:"8.5",mark:"喰",desc:"روایتی تاریک درباره هویت، تعلق و مرز مبهم انسان و هیولا."},
+{en:"Attack on Titan",fa:"حمله به تایتان",genre:"اکشن",score:"9.1",mark:"進",desc:"داستانی درباره آزادی، ترس، حقیقت و هزینه انتخاب‌ها."},
+{en:"Frieren: Beyond Journey's End",fa:"فریرن: فراتر از پایان سفر",genre:"فانتزی",score:"9.3",mark:"葬",desc:"تأملی آرام درباره زمان، خاطره و شناخت آدم‌ها."},
+{en:"Fullmetal Alchemist: Brotherhood",fa:"کیمیاگر تمام‌فلزی: برادری",genre:"ماجراجویی",score:"9.2",mark:"鋼",desc:"جهانی منسجم با پرسش‌هایی درباره مسئولیت و انسانیت."},
+{en:"Death Note",fa:"دفترچه مرگ",genre:"معمایی",score:"9.0",mark:"死",desc:"تقابل هوش، قدرت و برداشت‌های متفاوت از عدالت."},
+{en:"Steins;Gate",fa:"اشتاینز گیت",genre:"علمی‌تخیلی",score:"9.0",mark:"時",desc:"روایتی پیچیده درباره زمان و پیامد انتخاب‌ها."},
+{en:"Vinland Saga",fa:"حماسه وینلند",genre:"درام",score:"9.1",mark:"剣",desc:"سفری از انتقام به سوی معنای واقعی زندگی و صلح."},
+{en:"Monster",fa:"مانستر",genre:"روان‌شناختی",score:"9.0",mark:"怪",desc:"پرسشی عمیق درباره شر، وجدان و ارزش جان انسان."},
+{en:"Code Geass",fa:"کد گیاس",genre:"علمی‌تخیلی",score:"8.9",mark:"反",desc:"داستان قدرت، انقلاب و تصمیم‌های اخلاقی دشوار."},
+{en:"Hunter x Hunter",fa:"هانتر × هانتر",genre:"ماجراجویی",score:"9.0",mark:"狩",desc:"جهانی گسترده با شخصیت‌ها و مسیرهای پیش‌بینی‌ناپذیر."},
+{en:"Naruto Shippuden",fa:"ناروتو شیپودن",genre:"اکشن",score:"8.7",mark:"忍",desc:"روایتی درباره دوستی، اراده و چرخه نفرت."},
+{en:"Bleach",fa:"بلیچ",genre:"اکشن",score:"8.6",mark:"魂",desc:"جهانی از نبردها، هویت‌ها و مسئولیت‌های سنگین."},
+{en:"One Piece",fa:"وان پیس",genre:"ماجراجویی",score:"9.0",mark:"海",desc:"داستان آزادی، رویاها و پیوند میان انسان‌ها."},
+{en:"Demon Slayer",fa:"شیطان‌کش",genre:"اکشن",score:"8.6",mark:"滅",desc:"ترکیبی از مبارزه، خانواده و وفاداری."},
+{en:"Jujutsu Kaisen",fa:"جوجوتسو کایسن",genre:"اکشن",score:"8.6",mark:"呪",desc:"روایتی پرتحرک درباره ترس، فقدان و مسئولیت."},
+{en:"Chainsaw Man",fa:"مرد اره‌ای",genre:"روان‌شناختی",score:"8.5",mark:"刃",desc:"نگاهی متفاوت به خواسته‌های ساده و تنهایی انسان."},
+{en:"Mob Psycho 100",fa:"ماب سایکو ۱۰۰",genre:"درام",score:"8.9",mark:"霊",desc:"داستان رشد شخصی و ارزش انسان فراتر از قدرت."},
+{en:"Haikyuu!!",fa:"هایکیو",genre:"ورزشی",score:"8.8",mark:"飛",desc:"روایتی پرانرژی درباره تلاش، شکست و کار گروهی."},
+{en:"Your Lie in April",fa:"دروغ تو در آوریل",genre:"عاشقانه",score:"8.6",mark:"音",desc:"پیوند موسیقی، خاطره و احساسات انسانی."},
+{en:"Violet Evergarden",fa:"وایولت اورگاردن",genre:"درام",score:"8.9",mark:"手",desc:"تلاشی برای فهم احساسات و معنای کلمات."},
+{en:"Cowboy Bebop",fa:"کابوی بیباپ",genre:"علمی‌تخیلی",score:"8.8",mark:"宇",desc:"روایتی درباره گذشته، تنهایی و هویت."},
+{en:"Samurai Champloo",fa:"سامورایی چامپلو",genre:"اکشن",score:"8.5",mark:"侍",desc:"ترکیبی خاص از سفر، موسیقی و ماجراجویی."},
+{en:"Psycho-Pass",fa:"سایکو پس",genre:"معمایی",score:"8.7",mark:"監",desc:"پرسشی درباره عدالت، آزادی و کنترل اجتماعی."},
+{en:"Spy x Family",fa:"اسپای × فمیلی",genre:"درام",score:"8.5",mark:"家",desc:"داستانی سرگرم‌کننده درباره خانواده، اعتماد و رازها."},
+{en:"The Apothecary Diaries",fa:"خاطرات داروساز",genre:"معمایی",score:"8.8",mark:"薬",desc:"معماهایی جذاب با شخصیتی کنجکاو و دقیق."},
+{en:"A Silent Voice",fa:"صدای خاموش",genre:"درام",score:"8.9",mark:"声",desc:"روایتی درباره ارتباط، مسئولیت و درک دیگران."},
+{en:"Your Name",fa:"نام تو",genre:"عاشقانه",score:"8.8",mark:"君",desc:"داستانی درباره ارتباط، خاطره و سرنوشت."},
+{en:"Blue Lock",fa:"بلو لاک",genre:"ورزشی",score:"8.2",mark:"青",desc:"نگاهی رقابتی به جاه‌طلبی و فوتبال."},
+{en:"Erased",fa:"پاک‌شده",genre:"معمایی",score:"8.5",mark:"僕",desc:"معمایی درباره گذشته و فرصت تغییر."},
+{en:"Made in Abyss",fa:"ساخته‌شده در مغاک",genre:"فانتزی",score:"8.4",mark:"深",desc:"جهانی رازآلود با ماجراجویی و کشف ناشناخته‌ها."}
+];
 
-const profileForm=document.getElementById('profileForm');
-const profileView=document.getElementById('profileView');
-function renderProfile(){let p=null;try{p=JSON.parse(localStorage.getItem('ardyaProfile')||'null')}catch{};if(p){profileView.innerHTML='<strong>'+escapeHTML(p.name)+'</strong> · '+escapeHTML(p.genre)+'<p>'+escapeHTML(p.bio||'')+'</p>'}}
-profileForm.addEventListener('submit',e=>{e.preventDefault();const p={name:profileName.value.trim(),genre:favoriteGenre.value,bio:profileBio.value.trim()};localStorage.setItem('ardyaProfile',JSON.stringify(p));renderProfile();profileForm.reset()});
-renderProfile();
+const editorialData = [
+{title:"Tokyo Ghoul؛ هویت در مرز دو جهان",score:"8.5",body:"نقطه جذاب Tokyo Ghoul فقط فضای تاریک آن نیست؛ داستان، بحران تعلق و هویت را به مرکز تجربه کانکی می‌آورد. پرسش اصلی این است: وقتی هیچ‌کدام از جهان‌ها تو را کاملاً نمی‌پذیرند، خودت را چگونه تعریف می‌کنی؟"},
+{title:"Death Note؛ وقتی عدالت به قدرت تبدیل می‌شود",score:"9.0",body:"Death Note از یک ایده فراطبیعی برای ساختن جدالی اخلاقی استفاده می‌کند. اثر به‌جای ارائه پاسخ ساده، مخاطب را با این پرسش روبه‌رو می‌کند که آیا هدفی به‌ظاهر درست می‌تواند هر وسیله‌ای را توجیه کند؟"},
+{title:"Monster؛ شر در چهره انسان",score:"9.0",body:"Monster با ریتمی سنجیده و شخصیت‌هایی چندلایه، مفهوم مسئولیت اخلاقی را بررسی می‌کند. تعلیق اثر تنها از رازآلودبودن ماجرا نمی‌آید؛ از دشواری قضاوت درباره انسان‌ها نیز نیرو می‌گیرد."},
+{title:"Vinland Saga؛ عبور از چرخه انتقام",score:"9.1",body:"یکی از مهم‌ترین ویژگی‌های Vinland Saga تغییر معنای قدرت در طول داستان است. اثر به‌تدریج از هیجان درگیری فاصله می‌گیرد و درباره خشونت، رهایی و امکان ساختن زندگی تازه سؤال می‌کند."},
+{title:"Steins;Gate؛ بهای دست‌کاری زمان",score:"9.0",body:"Steins;Gate ایده سفر در زمان را به تجربه‌ای عاطفی و روایی تبدیل می‌کند. جزئیات اولیه در ادامه اهمیت پیدا می‌کنند و داستان نشان می‌دهد هر انتخاب، حتی اگر کوچک به نظر برسد، می‌تواند پیامدهای بزرگی داشته باشد."},
+{title:"Frieren؛ معنای زمان پس از پایان ماجراجویی",score:"9.3",body:"Frieren نقطه شروعی متفاوت دارد: ماجراجویی بزرگ تمام شده است. از همین‌جا داستانی درباره حافظه، گذر عمر و شناخت دیرهنگام دیگران شکل می‌گیرد؛ اثری آرام که قدرتش در مکث‌هاست."},
+{title:"Violet Evergarden؛ یادگرفتن زبان احساس",score:"8.9",body:"وایولت اورگاردن احساسات را نه با توضیح‌های طولانی، بلکه از راه نامه‌ها و برخوردهای انسانی دنبال می‌کند. مسیر شخصیت اصلی، تلاشی برای فهم معنای کلمات و فاصله میان گفتن و احساس‌کردن است."},
+{title:"Attack on Titan؛ آزادی و مسئولیت",score:"9.1",body:"Attack on Titan با گسترش جهان داستان، برداشت مخاطب از آزادی و دشمن را بارها به چالش می‌کشد. ارزش تحلیلی اثر در این است که پاسخ‌های ساده را کنار می‌زند و پیامد انتخاب‌ها را برجسته می‌کند."}
+];
 
-let english=false;document.getElementById('langBtn').addEventListener('click',()=>{english=!english;document.documentElement.lang=english?'en':'fa';document.documentElement.dir=english?'ltr':'rtl';document.getElementById('langBtn').textContent=english?'FA':'EN';document.querySelectorAll('[data-fa]').forEach(el=>{el.innerHTML=english?el.dataset.en:el.dataset.fa});});
+const $ = id => document.getElementById(id);
+const esc = value => String(value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+function renderAnime(){
+ const q=$("animeSearch").value.trim().toLocaleLowerCase();
+ const g=$("genreFilter").value;
+ const found=animeData.filter(a=>(g==="all"||a.genre===g)&&(`${a.en} ${a.fa}`.toLocaleLowerCase().includes(q)));
+ $("animeCount").textContent=`${found.length} / ${animeData.length} عنوان`;
+ $("animeGrid").innerHTML=found.length?found.map(a=>`
+ <article class="anime-card">
+  <div class="poster" data-mark="${esc(a.mark)}"><strong>${esc(a.en)}</strong></div>
+  <div class="card-body"><div class="meta"><span>${esc(a.genre)}</span><span class="score">★ ${esc(a.score)} / 10</span></div>
+  <h3>${esc(a.fa)}</h3><p>${esc(a.desc)}</p><div class="tags"><span class="tag">نقد و معرفی</span><span class="tag">${esc(a.genre)}</span></div></div>
+ </article>`).join(""):`<div class="empty">نتیجه‌ای پیدا نشد. نام یا ژانر دیگری را امتحان کن.</div>`;
+}
+$("animeSearch").addEventListener("input",renderAnime);
+$("genreFilter").addEventListener("change",renderAnime);
+renderAnime();
+
+$("editorialReviews").innerHTML=editorialData.map(r=>`
+<article class="review-card"><div class="review-top"><h3>${esc(r.title)}</h3><span class="label">یادداشت تحریریه</span></div>
+<p>${esc(r.body)}</p><small>امتیاز تحریریه: ★ ${esc(r.score)} / 10</small></article>`).join("");
+
+function getSavedReviews(){try{return JSON.parse(localStorage.getItem("ardyaCommunityReviews")||"[]")}catch{return []}}
+function renderCommunity(){
+ const items=getSavedReviews();
+ $("communityReviews").innerHTML=items.length?items.map(r=>`
+ <article class="user-review"><strong>${esc(r.anime)} — ${esc(r.name)}</strong>
+ <p>${esc(r.body).replace(/\n/g,"<br>")}</p><small>★ ${esc(r.rating)}/10 · ${esc(r.spoiler)} · ثبت‌شده در همین مرورگر</small></article>`).join(""):"<p class='notice'>هنوز نقدی در این مرورگر ثبت نشده است. نقدهای تحریریه را در بخش بالا بخوان.</p>";
+}
+$("reviewForm").addEventListener("submit",event=>{
+ event.preventDefault();
+ const review={
+  name:$("username").value.trim(),
+  anime:$("anime").value.trim(),
+  rating:$("rating").value,
+  spoiler:$("spoiler").value,
+  body:$("reviewBody").value.trim()
+ };
+ if(!review.name||!review.anime||review.body.length<20)return;
+ const items=getSavedReviews();items.unshift(review);
+ try{localStorage.setItem("ardyaCommunityReviews",JSON.stringify(items.slice(0,30)));renderCommunity();$("reviewForm").reset();alert("نقد در همین مرورگر ذخیره شد.");}
+ catch{alert("ذخیره‌سازی در این مرورگر در دسترس نیست.");}
+});
+renderCommunity();
+
+let english=false;
+$("langBtn").addEventListener("click",()=>{
+ english=!english;
+ document.documentElement.lang=english?"en":"fa";
+ document.documentElement.dir=english?"ltr":"rtl";
+ $("langBtn").textContent=english?"FA":"EN";
+ document.querySelectorAll("[data-fa][data-en]").forEach(el=>{el.innerHTML=english?el.dataset.en:el.dataset.fa});
+ $("animeSearch").placeholder=english?"Search anime title...":"نام انیمه را جست‌وجو کن...";
+ $("genreFilter").options[0].text=english?"All genres":"همه ژانرها";
+});
 </script>
-</body></html>
+</body>
+</html>
