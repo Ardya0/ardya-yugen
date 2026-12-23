@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-DOMAIN.example with the real domain after publishing. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://YOUR-DOMAIN.example/</loc>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/rules.html</loc>
+  </url>
+  <url>
+    <loc>https://YOUR-DOMAIN.example/privacy.html</loc>
+  </url>
+</urlset>

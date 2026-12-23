@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# After deployment, add your real sitemap URL, for example:
+# Sitemap: https://YOUR-DOMAIN.example/sitemap.xml
