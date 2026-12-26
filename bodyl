@@ -176,5 +176,21 @@ $("menuBtn").addEventListener("click",()=>{const open=$("mainNav").classList.tog
 $("mainNav").querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{$("mainNav").classList.remove("open");$("menuBtn").setAttribute("aria-expanded","false");}));
 renderAnime();renderCommunity();loadCMSContent();
 </script>
+ <script src="https://cdn.jsdelivr.net/npm/appwrite@21.1.0"></script>
+
+<script>
+const APPWRITE_ENDPOINT = "https://fra.cloud.appwrite.io/v1";
+const APPWRITE_PROJECT_ID = "6b30437b0024b58a75a9";
+const APPWRITE_DATABASE_ID = "6b304481002a0937a106";
+const APPWRITE_ANIME_TABLE_ID = "anime";
+
+const appwriteClient = new Appwrite.Client()
+  .setEndpoint(APPWRITE_ENDPOINT)
+  .setProject(APPWRITE_PROJECT_ID);
+
+const appwriteTables = new Appwrite.TablesDB(appwriteClient);
+
+console.log("ARDYA YUGEN: Appwrite connected");
+ </script>
 </body>
 </html>
