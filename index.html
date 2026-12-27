@@ -206,6 +206,24 @@ if (typeof Appwrite !== "undefined" && appwriteTables) {
   document.getElementById("appwriteTest").textContent =
     "خطا در بارگذاری SDK اپ‌ورایت";
 }
+ appwriteTables.listRows({
+  databaseId: APPWRITE_DATABASE_ID,
+  tableId: APPWRITE_ANIME_TABLE_ID
+}).then(result => {
+  const box = document.getElementById("appwriteTest");
+
+  const found = result.rows.some(
+    row => row.slug === "attack-on-titan"
+  );
+
+  box.textContent = found
+    ? "اتصال به دیتابیس موفق است؛ انیمه دریافت شد."
+    : "اتصال برقرار است، اما انیمه آزمایشی پیدا نشد.";
+
+}).catch(error => {
+  document.getElementById("appwriteTest").textContent =
+    "خطای دیتابیس: " + error.message;
+});
  </script>
 </body>
 </html>
