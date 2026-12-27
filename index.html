@@ -66,7 +66,7 @@ const APPWRITE={endpoint:'https://fra.cloud.appwrite.io/v1',projectId:'6b30437b0
 const $=id=>document.getElementById(id);const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let animeRows=[],shown=20,english=false;
 function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3500)}
-function query(method,column,values){return JSON.stringify({method,column,values})}
+function query(method,attribute,values){return JSON.stringify({method,attribute,values})}
 async function loadAnime(){
  const q=query('equal','is_published',[true]);
  const url=`${APPWRITE.endpoint}/tablesdb/${APPWRITE.databaseId}/tables/${APPWRITE.tableId}/rows?queries%5B0%5D=${encodeURIComponent(q)}&limit=100&total=true`;
