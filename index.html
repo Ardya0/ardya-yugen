@@ -190,7 +190,22 @@ const appwriteClient = new Appwrite.Client()
 
 const appwriteTables = new Appwrite.TablesDB(appwriteClient);
 
-console.log("ARDYA YUGEN: Appwrite connected");
+console.log("Appwrite SDK:", typeof Appwrite);
+console.log("Appwrite Client:", typeof appwriteClient);
+console.log("Appwrite TablesDB:", typeof appwriteTables);
+
+document.body.insertAdjacentHTML(
+  "beforeend",
+  '<div id="appwriteTest" style="position:fixed;bottom:10px;left:10px;z-index:9999;background:#191016;color:white;padding:12px;border:1px solid #e43b50;border-radius:8px;font-size:12px">در حال بررسی Appwrite...</div>'
+);
+
+if (typeof Appwrite !== "undefined" && appwriteTables) {
+  document.getElementById("appwriteTest").textContent =
+    "SDK اپ‌ورایت با موفقیت بارگذاری شد.";
+} else {
+  document.getElementById("appwriteTest").textContent =
+    "خطا در بارگذاری SDK اپ‌ورایت";
+}
  </script>
 </body>
 </html>
