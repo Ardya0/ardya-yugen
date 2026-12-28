@@ -24,6 +24,49 @@
 @media(max-width:1000px){.links{gap:12px}.links a{font-size:11px}.anime-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.feature-grid{grid-template-columns:1fr 1fr}.feature-card:first-child{grid-column:1/-1}.portal-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:720px){.nav{height:68px}.links{display:none}.menu-btn{display:inline-flex}.hero{padding:42px 0}.hero-grid{grid-template-columns:1fr;gap:25px}.hero-art{min-height:260px}.hero h1{font-size:42px}.hero-stats{gap:18px}.section{padding:43px 0}.section-head{align-items:start;flex-direction:column}.anime-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.poster{height:185px}.editorial-grid{grid-template-columns:1fr}.community-band{grid-template-columns:1fr}.community-aside{border-right:0;border-top:1px solid #583044;padding:18px 0 0}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}.detail-layout{grid-template-columns:1fr}.detail-poster{max-width:230px}.detail-main{padding:18px}}
 @media(max-width:420px){.wrap{width:calc(100% - 24px)}.brand{font-size:17px}.brand small{font-size:8px}.actions .btn{padding:8px 10px}.hero h1{font-size:36px}.feature-grid{grid-template-columns:1fr}.feature-card:first-child{grid-column:auto}.portal-grid{grid-template-columns:1fr 1fr}.portal{padding:15px}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.anime-info{padding:10px}.anime-info h3{font-size:12px}}
+.archive-tools{display:flex;flex-wrap:wrap}.archive-tools>*{flex:1 1 140px;min-width:0}#animeSearch{flex-basis:100%}#yearFilter{background:var(--surface);color:inherit;border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit}
+header{position:sticky;top:0;z-index:40}section[id]{scroll-margin-top:80px}
+.menu-panel{position:fixed;top:70px;inset-inline:12px;z-index:50;background:#15141c;border:1px solid #9c344c;border-radius:14px;padding:8px;display:grid;max-width:420px;margin-inline:auto}.menu-panel[hidden]{display:none}.menu-panel a{padding:14px;color:#fff}
+.tabbar{display:none}
+@media(max-width:900px){.menu-btn{display:inline-flex!important}.tabbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:45;background:#111016f5;border-top:1px solid #9c344c66;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}.tabbar>*{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:0;color:#ddd;font:inherit;font-size:11px;padding:4px;cursor:pointer}.tabbar span{font-size:20px;line-height:1}body{padding-bottom:70px}#toast{bottom:85px!important}}
+.top-row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.top-card{flex:0 0 150px;scroll-snap-align:start}.top-card .poster{height:215px;border-radius:14px;margin-bottom:8px}.top-card b{display:block;font-size:12px;direction:ltr;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top-card span{color:var(--gold);font-size:12px}
+.anime-card{border-radius:16px}.anime-card:active,.top-card:active{transform:scale(.97)}.detail-main{box-shadow:0 20px 60px #0007}.detail-desc{line-height:2.2}#descToggle{margin:10px 0}.links a.active,.tabbar a.active{color:var(--red)}.section{animation:rise .35s ease}@keyframes rise{from{opacity:0;transform:translateY(10px)}}@media(prefers-reduced-motion:reduce){.section{animation:none}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&family=DM+Sans:wght@400;700;900&display=swap" rel="stylesheet">
+<style id="theme">
+:root{--bg:#07040a;--surface:#140b12;--surface2:#1e1019;--surface3:#291522;--line:#ffffff17;--red:#ff3b5c;--red2:#8f102f;--radius:22px}
+body{background:var(--bg);isolation:isolate}
+body::before{content:'';position:fixed;inset:0;z-index:-2;background:radial-gradient(60% 45% at 85% 8%,#a3123a66,transparent 70%),radial-gradient(55% 40% at 5% 55%,#5a0f4a55,transparent 70%),radial-gradient(70% 45% at 60% 105%,#c1163866,transparent 70%),linear-gradient(160deg,#12060d,#07040a 55%,#14060c)}
+body::after{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(#ffffff2e 1px,transparent 1.6px),radial-gradient(#ff6b8438 1px,transparent 2px);background-size:90px 90px,140px 140px;background-position:0 0,40px 60px}
+.hero,.section,.section.alt,.ticker,footer,.detail-view{background:transparent}
+.section.alt{background:#ffffff05;border-block:1px solid var(--line)}
+header{background:#0a0509b8;border-bottom:1px solid #ff3b5c33}
+.hero{padding:80px 0 70px;border:0}
+.hero h1{text-shadow:0 0 40px #ff3b5c55}
+.hero h1 span{background:linear-gradient(90deg,#ff3b5c,#ffb56b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{border-radius:999px;background:#ffffff0d;backdrop-filter:blur(10px)}
+.btn.primary{background:linear-gradient(120deg,#ff3b5c,#a30f36);border:0;box-shadow:0 8px 28px #ff3b5c55}
+.section-head h2{font-size:clamp(26px,4vw,40px)}
+.section-head h2::after{content:'';display:block;width:64px;height:4px;border-radius:4px;margin-top:8px;background:linear-gradient(90deg,#ff3b5c,transparent)}
+.anime-card,.feature-card,.portal,.detail-main,.community-aside,.editorial-grid>*,.community-band>*{background:linear-gradient(160deg,#ffffff12,#ffffff05);border:1px solid var(--line);border-radius:22px}
+.anime-card{overflow:hidden;transition:.25s}.anime-card:hover,.feature-card:hover,.portal:hover{border-color:#ff3b5c99;box-shadow:0 14px 45px #ff3b5c33;transform:translateY(-6px)}
+.poster,.anime-grid .poster{height:auto;aspect-ratio:2/3}.top-card .poster{height:auto;border:1px solid var(--line);box-shadow:0 10px 30px #0008}
+.archive-tools input,.archive-tools select{background:#ffffff0d;color:var(--text);border:1px solid var(--line);border-radius:999px;padding:13px 18px}.archive-tools option{background:#1e1019}
+.tabbar{border-radius:26px;border:1px solid #ff3b5c55!important;left:10px!important;right:10px!important;bottom:8px!important;background:#160a12ee!important;backdrop-filter:blur(16px);box-shadow:0 10px 35px #000a}
+.tabbar a.active{background:#ff3b5c22;border-radius:18px}
+.menu-panel{background:#160a12f5;border-radius:22px}
+</style>
+<style id="streaming">
+.hero,.ticker,#homeView>.section:not([id]){display:none!important}
+.billboard{position:relative;min-height:min(78vh,640px);display:flex;align-items:flex-end;overflow:hidden;background:linear-gradient(135deg,#4a0d2a,#1b0a2e 55%,#3a1605)}
+.billboard::before{content:'';position:absolute;inset:0;background:var(--art,none) center 25%/cover;opacity:.75}
+.billboard::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#07040a 2%,#07040ab0 40%,transparent 80%)}
+.bb-text{position:relative;z-index:1;padding:28px 20px 34px;max-width:640px}.bb-tag{color:#ff8a1f;font-weight:900;font-size:13px}
+.bb-text h1{font-size:clamp(30px,7vw,58px);margin:8px 0;line-height:1.25}.bb-meta{color:#ffd23f;font-size:13px}.bb-text p{font-size:13px;line-height:2;color:#ddd;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.bb-buttons{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}.bb-btn{padding:14px 24px;border-radius:8px;background:#ffffff26;font-weight:900;font-size:14px}.bb-btn.main{background:linear-gradient(100deg,#ff8a1f,#ff3b5c);color:#fff}
+.rows{padding:6px 0 30px}.rail{margin:22px 0;padding-inline:16px}.rail-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.rail-head h2{font-size:19px;margin:0;border-inline-start:5px solid var(--accent);padding-inline-start:10px}.rail-head a{color:var(--accent);font-weight:900;padding:8px}
+.rail .top-card{flex-basis:clamp(130px,30vw,185px);transition:.2s}.rail .top-card:hover{transform:scale(1.06)}.rail .top-card span{color:var(--accent)}.rail .top-row{scrollbar-width:none}
 </style>
 </head>
 <body>
@@ -33,7 +76,11 @@
 <nav class="links"><a href="#archive">دانشنامه</a><a href="#universe">دنیای انیمه</a><a href="#journal">مجله</a><a href="#community">جامعه</a></nav>
 <div class="actions"><button class="btn lang" id="langBtn" type="button">EN</button><a class="btn primary" href="#archive">کاوش انیمه‌ها</a><button class="btn menu-btn" id="menuBtn" type="button" aria-label="منو">☰</button></div>
 </div></header>
+<nav id="menuPanel" class="menu-panel" hidden aria-label="فهرست بخش‌ها"><a href="#archive">📺 دانشنامه انیمه</a><a href="#universe">✦ دنیای انیمه</a><a href="#journal">📰 مجله و اخبار</a><a href="#community">💬 جامعه کاربران</a></nav>
+<nav class="tabbar" aria-label="دسترسی سریع"><a href="#home"><span>⌂</span>خانه</a><a href="#archive"><span>▦</span>آرشیو</a><button type="button" id="searchNav"><span>⌕</span>جست‌وجو</button><a href="#journal"><span>☰</span>مجله</a><a href="#community"><span>◎</span>جامعه</a></nav>
 <main id="homeView">
+<div id="billboard" class="billboard"><div class="bb-text"><div class="bb-tag">★ انتخاب ویژه</div><h1 id="bbTitle">ARDYA YŪGEN</h1><div id="bbMeta" class="bb-meta"></div><p id="bbDesc">جهان انیمه در یک خانه.</p><div class="bb-buttons"><a id="bbMore" class="bb-btn main" href="#archive">مشاهدهٔ جزئیات</a><a class="bb-btn" href="#archive">همهٔ انیمه‌ها</a></div></div></div>
+<div id="rows" class="rows"></div>
 <section class="hero"><div class="wrap hero-grid"><div>
 <div class="eyebrow">A GLOBAL ANIME DESTINATION</div>
 <h1>جهان انیمه،<br><span>بی‌مرز و فراتر از تصور.</span></h1>
@@ -64,29 +111,139 @@
 'use strict';
 const APPWRITE={endpoint:'https://fra.cloud.appwrite.io/v1',projectId:'6b30437b0024b58a75a9',databaseId:'6b304481002a0937a106',tableId:'anime'};
 const $=id=>document.getElementById(id);const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let animeRows=[],shown=20,english=false;
+const GENRE_FA={Action:'اکشن',Adventure:'ماجراجویی',Comedy:'کمدی',Drama:'درام',Ecchi:'اچی',Fantasy:'فانتزی',Horror:'ترسناک','Mahou Shoujo':'دختر جادویی',Mecha:'مکا',Music:'موسیقی',Mystery:'معمایی',Psychological:'روان‌شناختی',Romance:'عاشقانه','Sci-Fi':'علمی‌تخیلی','Slice of Life':'برشی از زندگی',Sports:'ورزشی',Supernatural:'فراطبیعی',Thriller:'هیجانی'};
+let animeRows=[],total=0,offset=0,requestId=0,searchTimer;
+const PAGE=24,GENRES=['Action','Adventure','Comedy','Drama','Ecchi','Fantasy','Horror','Mahou Shoujo','Mecha','Music','Mystery','Psychological','Romance','Sci-Fi','Slice of Life','Sports','Supernatural','Thriller'];
+const fa=n=>Number(n).toLocaleString('fa-IR');
 function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3500)}
-function query(method,attribute,values){return JSON.stringify({method,attribute,values})}
-async function loadAnime(){
- const q=query('equal','is_published',[true]);
- const url=`${APPWRITE.endpoint}/tablesdb/${APPWRITE.databaseId}/tables/${APPWRITE.tableId}/rows?queries%5B0%5D=${encodeURIComponent(q)}&limit=100&total=true`;
- try{
-  const res=await fetch(url,{headers:{'X-Appwrite-Project':APPWRITE.projectId,'Content-Type':'application/json'}});
-  const data=await res.json();if(!res.ok)throw new Error(data.message||`HTTP ${res.status}`);
-  animeRows=Array.isArray(data.rows)?data.rows:[];
-  $('heroAnimeCount').textContent=Number(data.total??animeRows.length).toLocaleString('fa-IR');
-  buildGenres();renderAnime();
-  $('archiveStatus').textContent=`${Number(data.total??animeRows.length).toLocaleString('fa-IR')} عنوان منتشرشده در آرشیو`;
- }catch(err){console.error('ARDYA archive error:',err);$('archiveStatus').textContent='اتصال به آرشیو برقرار نشد؛ لطفاً کمی بعد دوباره تلاش کن.';$('animeGrid').innerHTML=`<div class="empty">دریافت آرشیو ناموفق بود.<br><small>${esc(err.message)}</small><br><button class="btn" style="margin-top:12px" onclick="loadAnime()">تلاش دوباره</button></div>`;$('heroAnimeCount').textContent='—';}
+function query(method,attribute,values){return {method,...(attribute?{attribute}:{}),...(values?{values}:{})}}
+async function fetchRows(queries){
+ const params=queries.map((q,i)=>`queries%5B${i}%5D=${encodeURIComponent(JSON.stringify(q))}`).join('&');
+ const res=await fetch(`${APPWRITE.endpoint}/tablesdb/${APPWRITE.databaseId}/tables/${APPWRITE.tableId}/rows?${params}`,{headers:{'X-Appwrite-Project':APPWRITE.projectId}});
+ const data=await res.json();if(!res.ok)throw new Error(data.message||`HTTP ${res.status}`);return data;
 }
+function filters(){
+ const list=[query('equal','is_published',[true])];
+ const text=$('animeSearch').value.trim();
+ if(text)list.push(query('or',null,['title_en','title_fa','title_native'].map(a=>query('contains',a,[text]))));
+ const genre=$('genreFilter').value;if(genre!=='all')list.push(query('contains','genres',[genre]));
+ const status=$('statusFilter').value;if(status!=='all')list.push(query('equal','status',[status]));
+ const year=parseInt($('yearFilter').value,10);if(year)list.push(query('equal','start_year',[year]));
+ const sort=$('sortFilter').value;
+ list.push(sort==='score'?query('orderDesc','anilist_score'):sort==='title'?query('orderAsc','title_en'):query('orderDesc','$createdAt'));
+ return list;
+}
+async function loadAnime(more=false){
+ const id=++requestId;
+ if(!more){offset=0;animeRows=[];$('animeGrid').innerHTML='<div class="empty">در حال دریافت…</div>';$('loadMore').hidden=true}
+ $('loadMore').disabled=true;
+ try{
+  const data=await fetchRows([...filters(),query('limit',null,[PAGE]),query('offset',null,[offset])]);
+  if(id!==requestId)return;
+  animeRows=animeRows.concat(data.rows);total=data.total;offset+=data.rows.length;
+  renderAnime(data.rows.length===PAGE);fillPosters(data.rows);
+ }catch(err){
+  if(id!==requestId)return;console.error('ARDYA archive error:',err);
+  $('archiveStatus').textContent='دریافت آرشیو ناموفق بود.';
+  if(!more)$('animeGrid').innerHTML=`<div class="empty"><small>${esc(err.message)}</small><br><button class="btn" onclick="loadAnime()">تلاش دوباره</button></div>`;
+  else{toast('دریافت ادامه فهرست ناموفق بود.');$('loadMore').hidden=false}
+ }finally{if(id===requestId)$('loadMore').disabled=false}
+}
+async function loadCount(){try{const d=await fetchRows([query('equal','is_published',[true]),query('limit',null,[1])]);$('heroAnimeCount').textContent=fa(d.total)+(d.total>=5000?'+':'')}catch{$('heroAnimeCount').textContent='—'}}
 function genresOf(row){let g=row.genres??[];if(typeof g==='string'){try{g=JSON.parse(g)}catch{g=g.split(',')}}return Array.isArray(g)?g:[]}
-function buildGenres(){const sel=$('genreFilter');const keep=sel.value;const all=[...new Set(animeRows.flatMap(genresOf).filter(Boolean))].sort((a,b)=>String(a).localeCompare(String(b)));sel.innerHTML='<option value="all">همه ژانرها</option>'+all.map(g=>`<option value="${esc(g)}">${esc(g)}</option>`).join('');if(all.includes(keep))sel.value=keep}
-function sortedRows(){let rows=[...animeRows];const q=$('animeSearch').value.trim().toLocaleLowerCase();const genre=$('genreFilter').value;rows=rows.filter(a=>{const title=[a.title_fa,a.title_en,a.title_native,a.slug,...(Array.isArray(a.synonyms)?a.synonyms:[])].join(' ').toLocaleLowerCase();return (!q||title.includes(q))&&(genre==='all'||genresOf(a).includes(genre))});const sort=$('sortFilter').value;if(sort==='score')rows.sort((a,b)=>(Number(b.anilist_score)||0)-(Number(a.anilist_score)||0));else if(sort==='title')rows.sort((a,b)=>String(a.title_fa||a.title_en).localeCompare(String(b.title_fa||b.title_en),'fa'));else rows.sort((a,b)=>String(b.updated_at||b.created_at||'').localeCompare(String(a.updated_at||a.created_at||'')));return rows}
-function renderAnime(){const rows=sortedRows();const page=rows.slice(0,shown);$('archiveStatus').textContent=`نمایش ${page.length.toLocaleString('fa-IR')} از ${rows.length.toLocaleString('fa-IR')} عنوان`;if(!page.length){$('animeGrid').innerHTML='<div class="empty">عنوانی با این مشخصات پیدا نشد.</div>'}else{$('animeGrid').innerHTML=page.map(a=>{const poster=a.cover_image?`<img src="${esc(a.cover_image)}" alt="${esc(a.title_fa||a.title_en)}" loading="lazy" onerror="this.style.display='none';this.parentElement.querySelector('.poster-fallback').style.display='grid'">`:'';const score=Number(a.anilist_score);const comm=Number(a.community_score);return `<a class="anime-card" href="#anime/${encodeURIComponent(a.slug||a.$id)}"><div class="poster">${poster}<div class="poster-fallback" style="${a.cover_image?'display:none':''}">幽</div><div class="poster-label">${esc(a.title_en||a.title_native||'ANIME')}</div></div><div class="anime-info"><h3>${esc(a.title_fa||a.title_en||'بدون عنوان')}</h3><div class="anime-sub">${esc(a.title_en||a.title_native||'')}</div><div class="scores">${Number.isFinite(score)&&score>0?`<span class="score">AniList ★ ${score.toFixed(1)}</span>`:''}${Number.isFinite(comm)&&comm>0?`<span class="score community">Community ★ ${comm.toFixed(1)}</span>`:''}</div></div></a>`}).join('')}$('loadMore').hidden=rows.length<=shown}
-function showDetail(slug){const a=animeRows.find(x=>String(x.slug||x.$id)===slug);if(!a){$('detailContent').innerHTML='<div class="empty">این عنوان در آرشیو پیدا نشد.</div>';return}const genres=genresOf(a);const cover=a.cover_image?`<img class="detail-poster" src="${esc(a.cover_image)}" alt="${esc(a.title_fa||a.title_en)}">`:'<div class="detail-poster poster-fallback">幽</div>';const score=Number(a.anilist_score),community=Number(a.community_score);$('detailContent').innerHTML=`<div class="detail-layout"><div>${cover}</div><article class="detail-main"><div class="kicker">ANIME DATABASE / ${esc(a.format||'ANIME')}</div><h1>${esc(a.title_fa||a.title_en||'بدون عنوان')}</h1><div class="ltr muted">${esc(a.title_en||a.title_native||'')}</div><div class="detail-scores">${Number.isFinite(score)&&score>0?`<span class="score">AniList ★ ${score.toFixed(1)} / 10</span>`:''}${Number.isFinite(community)&&community>0?`<span class="score community">Community ★ ${community.toFixed(1)} / 10</span>`:''}</div><div class="detail-meta">${genres.map(g=>`<span>${esc(g)}</span>`).join('')}${a.start_year?`<span>${esc(a.start_year)}</span>`:''}${a.status?`<span>${esc(a.status)}</span>`:''}${a.episodes?`<span>${esc(a.episodes)} قسمت</span>`:''}</div><p class="detail-desc">${esc(a.description_fa||a.description_en||'توضیحات این اثر هنوز ثبت نشده است.')}</p>${a.studios?`<p class="muted">استودیو: ${esc(Array.isArray(a.studios)?a.studios.join('، '):a.studios)}</p>`:''}${a.trailer_url?`<a class="btn" href="${esc(a.trailer_url)}" target="_blank" rel="noopener">مشاهده تریلر ↗</a>`:''}<hr style="border:0;border-top:1px solid var(--line);margin:24px 0"><h3>دیدگاه و امتیاز کاربران</h3><p class="muted" style="font-size:12px;line-height:2">بخش نظرات عمومی و امتیازدهی کاربران در مرحله بعد با حساب کاربری و جداول مستقل Appwrite فعال می‌شود. امتیاز AniList در این بخش جداگانه باقی می‌ماند.</p></article></div>`}
-function route(){const hash=decodeURIComponent(location.hash||'#home');const match=hash.match(/^#anime\/(.+)$/);if(match){$('homeView').style.display='none';$('detailView').style.display='block';showDetail(match[1]);window.scrollTo(0,0)}else{$('homeView').style.display='block';$('detailView').style.display='none'}}
-$('animeSearch').addEventListener('input',()=>{shown=20;renderAnime()});$('genreFilter').addEventListener('change',()=>{shown=20;renderAnime()});$('sortFilter').addEventListener('change',()=>{shown=20;renderAnime()});$('loadMore').addEventListener('click',()=>{shown+=20;renderAnime()});window.addEventListener('hashchange',route);$('menuBtn').addEventListener('click',()=>toast('برای جابه‌جایی از پیوندهای بخش‌های صفحه استفاده کن.'));
+function posterHtml(a){return (a.cover_image?`<img src="${esc(a.cover_image)}" data-row="${esc(a.$id)}" alt="${esc(a.title_fa||a.title_en)}" loading="lazy" referrerpolicy="no-referrer">`:'')}
+// If a poster is missing or broken, ask AniList for a fresh address once.
+async function fillPosters(rows){
+ const broken=rows.filter(a=>a.anilist_id&&!a.cover_image);if(!broken.length)return;
+ try{
+  const res=await fetch('https://graphql.anilist.co',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:'query($ids:[Int]){Page(perPage:50){media(id_in:$ids,type:ANIME){id coverImage{extraLarge large}}}}',variables:{ids:broken.map(a=>Number(a.anilist_id)).slice(0,50)}})});
+  const media=(await res.json()).data.Page.media;
+  for(const m of media){const url=m.coverImage.extraLarge||m.coverImage.large;const a=broken.find(x=>Number(x.anilist_id)===m.id);if(!a||!url)continue;a.cover_image=url;
+   document.querySelectorAll(`[data-poster="${CSS.escape(a.$id)}"]`).forEach(box=>{box.querySelector('img')?.remove();box.insertAdjacentHTML('afterbegin',posterHtml(a));const f=box.querySelector('.poster-fallback');if(f)f.style.display='none'})}
+ }catch(err){console.warn('Poster fallback failed',err)}
+}
+document.addEventListener('error',e=>{const img=e.target;if(img.tagName!=='IMG'||!img.dataset.row)return;const box=img.closest('[data-poster]');const f=box?.querySelector('.poster-fallback');if(f)f.style.display='grid';img.remove();const a=animeRows.find(x=>x.$id===img.dataset.row);if(a&&!a.retried){a.retried=true;a.cover_image='';fillPosters([a])}},true);
+function renderAnime(hasMore){
+ $('archiveStatus').textContent=animeRows.length?`نمایش ${fa(animeRows.length)} از ${fa(total)}${total>=5000?'+':''} عنوان`:'';
+ $('animeGrid').innerHTML=animeRows.length?animeRows.map(a=>{const score=Number(a.anilist_score),comm=Number(a.community_score);return `<a class="anime-card" href="#anime/${encodeURIComponent(a.slug||a.$id)}"><div class="poster" data-poster="${esc(a.$id)}">${posterHtml(a)}<div class="poster-fallback" style="${a.cover_image?'display:none':''}">幽</div><div class="poster-label">${esc(a.title_en||a.title_native||'ANIME')}</div></div><div class="anime-info"><h3>${esc(a.title_fa||a.title_en||'بدون عنوان')}</h3><div class="anime-sub">${esc(a.title_en||a.title_native||'')}</div><div class="scores">${score>0?`<span class="score">AniList ★ ${score.toFixed(1)}</span>`:''}${comm>0?`<span class="score community">Community ★ ${comm.toFixed(1)}</span>`:''}</div></div></a>`}).join(''):'<div class="empty">عنوانی با این مشخصات پیدا نشد.</div>';
+ $('loadMore').hidden=!hasMore;
+}
+async function showDetail(slug){
+ let a=animeRows.find(x=>String(x.slug||x.$id)===slug);
+ if(!a){$('detailContent').innerHTML='<div class="empty">در حال دریافت…</div>';
+  try{a=(await fetchRows([query('equal','slug',[slug]),query('equal','is_published',[true]),query('limit',null,[1])])).rows[0]}catch(err){console.error(err)}
+  if(location.hash&&decodeURIComponent(location.hash)!=='#anime/'+slug)return;
+  if(!a){$('detailContent').innerHTML='<div class="empty">این عنوان پیدا نشد.</div>';return}
+  animeRows.push(a)}
+ const score=Number(a.anilist_score),community=Number(a.community_score);
+ const desc=String(a.description_fa||a.description_en||'').replace(/<br\s*\/?>/gi,'\n').replace(/<[^>]+>/g,'').replace(/\n{3,}/g,'\n\n');
+ const native=a.title_native&&a.title_native!==a.title_en?a.title_native:'';
+ $('detailContent').innerHTML=`<div class="detail-layout"><div data-poster="${esc(a.$id)}">${posterHtml(a).replace('<img ','<img class="detail-poster" ')}<div class="detail-poster poster-fallback" style="${a.cover_image?'display:none':''}">幽</div></div><article class="detail-main"><div class="kicker">ANIME DATABASE / ${esc(a.format||'ANIME')}</div><h1>${esc(a.title_fa||a.title_en||'بدون عنوان')}</h1><div class="ltr muted">${esc(a.title_en||'')}</div><div class="muted">${esc(native)}</div><div class="detail-scores">${score>0?`<span class="score">AniList ★ ${score.toFixed(1)} / 10</span>`:''}${community>0?`<span class="score community">Community ★ ${community.toFixed(1)} / 10</span>`:''}</div><div class="detail-meta">${genresOf(a).map(g=>`<span>${esc(GENRE_FA[g]||g)}</span>`).join('')}${a.start_year?`<span>${esc(a.start_year)}</span>`:''}${a.status?`<span>${esc(STATUS[a.status]||a.status)}</span>`:''}${a.episodes?`<span>${esc(a.episodes)} قسمت</span>`:''}</div><p class="detail-desc" id="desc" dir="auto" style="white-space:pre-line">${esc(desc||'توضیحات این اثر هنوز ثبت نشده است.')}</p><div class="muted" id="descNote" style="font-size:11px"></div><button class="btn" id="descToggle" type="button" hidden></button> ${a.studios?.length?`<p class="muted">استودیو: ${esc([].concat(a.studios).join('، '))}</p>`:''}${a.trailer_url?`<a class="btn" href="${esc(a.trailer_url)}" target="_blank" rel="noopener">مشاهده تریلر ↗</a>`:''}<hr style="border:0;border-top:1px solid var(--line);margin:24px 0"><h3>دیدگاه و امتیاز کاربران</h3><p class="muted" style="font-size:12px;line-height:2">بخش نظرات و امتیازدهی کاربران در مرحله بعد فعال می‌شود.</p></article></div>`;
+ fillPosters([a]);
+ if(!a.description_fa&&desc)persianDescription(a,desc);
+}
+const STATUS={FINISHED:'پایان‌یافته',RELEASING:'در حال پخش',NOT_YET_RELEASED:'هنوز پخش نشده',CANCELLED:'لغوشده',HIATUS:'متوقف‌شده'};
+const VIEWS=['archive','universe','journal','community'];
+function route(){
+ const hash=decodeURIComponent(location.hash||'#home'),match=hash.match(/^#anime\/(.+)$/),view=VIEWS.includes(hash.slice(1))?hash.slice(1):'home';
+ $('homeView').style.display=match?'none':'block';$('detailView').style.display=match?'block':'none';
+ if(match)showDetail(match[1]);
+ else for(const el of $('homeView').children)el.style.display=(view==='home'?!VIEWS.includes(el.id):el.id===view)?'':'none';
+ document.querySelectorAll('.tabbar a,.links a').forEach(l=>l.classList.toggle('active',!match&&l.getAttribute('href')==='#'+view));
+ window.scrollTo(0,0);
+}
+const ROWS=[['بالاترین امتیازها',null,'#ff8a1f'],['اکشن پرهیجان','Action','#ff3b5c'],['عاشقانه','Romance','#ff6fb5'],['دنیاهای فانتزی','Fantasy','#9b6bff'],['کمدی','Comedy','#ffd23f'],['علمی‌تخیلی','Sci-Fi','#27d3c3']];
+const card=a=>`<a class="top-card" href="#anime/${encodeURIComponent(a.slug||a.$id)}"><div class="poster" data-poster="${esc(a.$id)}">${posterHtml(a)}<div class="poster-fallback" style="${a.cover_image?'display:none':''}">幽</div></div><b>${esc(a.title_en||a.title_fa)}</b>${Number(a.anilist_score)>0?`<span>★ ${Number(a.anilist_score).toFixed(1)}</span>`:''}</a>`;
+function billboard(a){
+ $('bbTitle').textContent=a.title_en||a.title_fa;
+ $('bbMeta').textContent=[Number(a.anilist_score)>0?'★ '+Number(a.anilist_score).toFixed(1):'',a.start_year||'',genresOf(a).slice(0,3).map(g=>GENRE_FA[g]||g).join(' • ')].filter(Boolean).join('   |   ');
+ $('bbDesc').textContent=a.description_fa||'';
+ $('bbMore').href='#anime/'+encodeURIComponent(a.slug||a.$id);
+ if(a.cover_image)$('billboard').style.setProperty('--art',`url("${encodeURI(a.cover_image)}")`);
+}
+async function loadTop(){
+ for(const [title,genre,color] of ROWS){
+  const box=document.createElement('section');box.className='rail';box.style.setProperty('--accent',color);$('rows').append(box);
+  try{
+   const q=[query('equal','is_published',[true]),query('orderDesc','anilist_score'),query('limit',null,[15])];
+   if(genre)q.push(query('contains','genres',[genre]));
+   const d=await fetchRows(q);if(!d.rows.length){box.remove();continue}
+   box.innerHTML=`<div class="rail-head"><h2>${title}</h2><a href="#archive" data-genre="${genre||''}">همه ›</a></div><div class="top-row">${d.rows.map(card).join('')}</div>`;
+   fillPosters(d.rows);
+   if(!genre){const picks=d.rows.slice(0,5);let i=0;billboard(picks[0]);setInterval(()=>billboard(picks[++i%picks.length]),8000)}
+  }catch(err){console.warn(err);box.remove()}
+ }
+}
+$('rows').addEventListener('click',e=>{const link=e.target.closest('[data-genre]');if(!link)return;$('genreFilter').value=link.dataset.genre||'all';$('sortFilter').value='score';loadAnime()});
+// Free machine translation (MyMemory), cached on the visitor's device.
+async function translate(text){
+ const parts=[];let part='';
+ for(const word of text.split(/(\s+)/)){if((part+word).length>450){parts.push(part);part=''}part+=word}
+ if(part.trim())parts.push(part);
+ const out=[];
+ for(const q of parts){const r=await fetch('https://api.mymemory.translated.net/get?langpair=en|fa&q='+encodeURIComponent(q));const d=await r.json();if(Number(d.responseStatus)!==200||d.quotaFinished)throw new Error('translation unavailable');out.push(d.responseData.translatedText)}
+ return out.join(' ');
+}
+async function persianDescription(a,english){
+ const box=$('desc'),note=$('descNote'),button=$('descToggle'),key='fa:'+a.$id;
+ let persian='';try{persian=localStorage.getItem(key)||''}catch{}
+ if(!persian){note.textContent='در حال ترجمه به فارسی…';
+  try{persian=await translate(english);try{localStorage.setItem(key,persian)}catch{}}catch{note.textContent='ترجمهٔ فارسی فعلاً در دسترس نیست؛ متن انگلیسی نمایش داده می‌شود.';return}}
+ if(!box.isConnected)return;
+ let showFa=true;const draw=()=>{box.textContent=showFa?persian:english;box.dir=showFa?'rtl':'ltr';button.textContent=showFa?'نمایش متن انگلیسی':'نمایش فارسی';note.textContent=showFa?'ترجمهٔ ماشینی؛ ممکن است دقیق نباشد.':''};
+ button.hidden=false;button.onclick=()=>{showFa=!showFa;draw()};draw();
+}
+$('genreFilter').innerHTML='<option value="all">همه ژانرها</option>'+GENRES.map(g=>`<option value="${g}">${GENRE_FA[g]}</option>`).join('');
+$('sortFilter').insertAdjacentHTML('afterend','<select id="statusFilter"><option value="all">همه وضعیت‌ها</option>'+Object.entries(STATUS).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')+'</select><input id="yearFilter" type="number" inputmode="numeric" placeholder="سال انتشار">');
+$('animeSearch').addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(loadAnime,400)});
+$('yearFilter').addEventListener('input',()=>{clearTimeout(searchTimer);const v=$('yearFilter').value;if(!v||v.length===4)searchTimer=setTimeout(loadAnime,400)});
+for(const id of ['genreFilter','sortFilter','statusFilter'])$(id).addEventListener('change',()=>loadAnime());
+$('loadMore').addEventListener('click',()=>loadAnime(true));window.addEventListener('hashchange',route);const menu=$('menuPanel'),closeMenu=()=>{menu.hidden=true;$('menuBtn').setAttribute('aria-expanded','false')};
+$('menuBtn').addEventListener('click',()=>{menu.hidden=!menu.hidden;$('menuBtn').setAttribute('aria-expanded',String(!menu.hidden))});
+menu.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});
+$('searchNav').addEventListener('click',()=>{closeMenu();if(location.hash.startsWith('#anime/'))location.hash='#archive';setTimeout(()=>{$('animeSearch').scrollIntoView({block:'center'});$('animeSearch').focus()},100)});
+document.querySelector('.tabbar').addEventListener('click',e=>{if(e.target.closest('a'))closeMenu();if(e.target.closest('a[href="#home"]'))window.scrollTo(0,0)});
 $('langBtn').addEventListener('click',()=>{english=!english;document.documentElement.lang=english?'en':'fa';document.documentElement.dir=english?'ltr':'rtl';$('langBtn').textContent=english?'FA':'EN';toast(english?'The English interface is being prepared.':'رابط فارسی زبان اصلی سایت است؛ نسخه انگلیسی در حال تکمیل است.')});
-loadAnime();route();
+loadCount();loadAnime();loadTop();route();
 </script>
 </body></html>
