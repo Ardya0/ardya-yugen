@@ -1,0 +1,75 @@
+name: ARDYA AniList Anime Import
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ardya-anime-import
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Import next anime
+        env:
+          KEY: ${{ secrets.ARDYA_ANIME_IMPORTER_KEY }}
+        run: |
+          cat > import.mjs <<'NODE'
+          import fs from 'node:fs';
+          const file = 'data/anime-import-state.json';
+          if (!process.env.KEY) throw new Error('Secret ARDYA_ANIME_IMPORTER_KEY is missing');
+          fs.mkdirSync('data', { recursive: true });
+          const state = fs.existsSync(file)
+            ? JSON.parse(fs.readFileSync(file, 'utf8'))
+            : { afterId: 0, total: 0, complete: false };
+
+          for (let i = 0; i < 8 && !state.complete; i++) {
+            const response = await fetch('https://fra.cloud.appwrite.io/v1/functions/ardya-anime-importer/executions', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'X-Appwrite-Project': '6b30437b0024b58a75a9',
+                'X-Appwrite-Key': process.env.KEY
+              },
+              body: JSON.stringify({
+                body: JSON.stringify({ afterId: state.afterId, perPage: 25 }),
+                async: false,
+                method: 'POST',
+                path: '/'
+              })
+            });
+            const execution = await response.json();
+            if (!response.ok) throw new Error(`Appwrite ${response.status}: ${execution.message}`);
+            if (execution.responseStatusCode !== 200) {
+              throw new Error(`Importer ${execution.responseStatusCode}: ${execution.responseBody || execution.errors}`);
+            }
+            const result = JSON.parse(execution.responseBody);
+            if (!result.ok) throw new Error(execution.responseBody);
+
+            state.afterId = result.lastId;
+            state.total += result.imported;
+            state.complete = !result.hasNextPage;
+            state.updatedAt = new Date().toISOString();
+            fs.writeFileSync(file, JSON.stringify(state, null, 2) + '\n');
+            console.log(`Saved ${result.imported}, total ${state.total}, last ID ${state.afterId}`);
+            await new Promise((resolve) => setTimeout(resolve, 5000));
+          }
+          NODE
+          node import.mjs
+
+      - name: Save progress
+        if: always()
+        run: |
+          test -f data/anime-import-state.json || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/anime-import-state.json
+          git diff --cached --quiet || { git commit -m "Update import progress"; git pull --rebase; git push; }
