@@ -262,8 +262,12 @@ $('magChips').addEventListener('click',e=>{if(e.target.tagName==='BUTTON')magazi
 magazine('همه');
 async function similar(a){
  const genres=genresOf(a);if(!genres.length)return;
- try{const d=await fetchRows([query('equal','is_published',[true]),query('contains','genres',[genres[0]]),query('orderDesc','anilist_score'),query('limit',null,[13])]);
-  const list=d.rows.filter(x=>x.$id!==a.$id).slice(0,12);if(!list.length||!location.hash.startsWith('#anime/'))return;
+ const find=list=>fetchRows([query('equal','is_published',[true]),...list.map(g=>query('contains','genres',[g])),query('orderDesc','anilist_score'),query('limit',null,[40])]);
+ try{let rows=(await find(genres.slice(0,2))).rows;
+  if(rows.length<7)rows=rows.concat((await find(genres.slice(0,1))).rows);
+  const shared=x=>genresOf(x).filter(g=>genres.includes(g)).length;
+  const list=[...new Map(rows.map(x=>[x.$id,x])).values()].filter(x=>x.$id!==a.$id).sort((x,y)=>shared(y)-shared(x)).slice(0,12);
+  if(!list.length||decodeURIComponent(location.hash)!=='#anime/'+(a.slug||a.$id))return;
   $('detailContent').querySelector('.similar')?.remove();
   $('detailContent').insertAdjacentHTML('beforeend',`<section class="rail similar" style="--accent:#2fc4c4"><div class="rail-head"><h2>انیمه‌های مشابه</h2><a href="#genre/${encodeURIComponent(genres[0])}">همه ›</a></div><div class="top-row">${list.map(card).join('')}</div></section>`);
   fillPosters(list);}catch(err){console.warn(err)}
@@ -272,7 +276,7 @@ async function similar(a){
 async function watch(a){
  const content=$('detailContent');content.querySelector('.watch')?.remove();
  const id=String(a.trailer_url||'').match(/(?:youtu\.be\/|v=|embed\/)([\w-]{11})/)?.[1];
- content.insertAdjacentHTML('beforeend',`<section class="watch"><h2>▶ تماشا</h2>${id?`<iframe src="https://www.youtube-nocookie.com/embed/${id}" title="تریلر" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`:''}<div class="watch-links">در حال یافتن پخش‌کننده‌های رسمی…</div></section>`);
+ content.insertAdjacentHTML('beforeend',`<section class="watch"><h2>▶ تماشا</h2>${id?`<iframe src="https://www.youtube-nocookie.com/embed/${id}" title="تریلر" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`:''}<div class="watch-links">در حال یافتن پخش‌کننده‌های رسمی…</div><p>قسمت‌های کامل رایگان، اگر کانال رسمی پخششان کرده باشد:</p><div class="watch-links free">${[['Muse Asia','@MuseAsia'],['Ani-One','@AniOneAsia']].map(([n,h])=>`<a href="https://www.youtube.com/${h}/search?query=${encodeURIComponent(a.title_en||a.title_native||'')}" target="_blank" rel="noopener">جست‌وجو در ${n} ↗</a>`).join('')}</div></section>`);
  const box=content.querySelector('.watch-links');let links=[];
  try{if(a.anilist_id){const r=await fetch('https://graphql.anilist.co',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:'query($id:Int){Media(id:$id,type:ANIME){externalLinks{url site type}}}',variables:{id:Number(a.anilist_id)}})});
   links=((await r.json()).data.Media.externalLinks||[]).filter(l=>l.type==='STREAMING'&&/^https?:/.test(l.url))}}catch(err){console.warn(err)}
